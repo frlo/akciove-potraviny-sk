@@ -2,7 +2,7 @@
 
 Automaticky aktualizovaný prehľad akciových potravín zo slovenských reťazcov v čistom Markdown formáte pre AI agentov a rýchle vyhľadávanie.
 
-- **Posledná aktualizácia:** 2026-12-12 19:24 CET
+- **Posledná aktualizácia:** 2026-12-12 19:37 CET
 - **Spolu položiek:** 1528
 - **Plán aktualizácie:** Pondelok a štvrtok o 06:00 CET (GitHub Actions)
 

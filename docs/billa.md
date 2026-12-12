@@ -1,6 +1,6 @@
 # Billa Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-12 19:24 CET
+- **Posledná aktualizácia:** 2026-12-12 19:37 CET
 - **Počet položiek:** 957
 - **Zdroj:** [billa.sk oficiálne API (KW 50/2026)](https://www.billa.sk/produkty/leaflet-99000000)
 - **Aktuálny leták:** [BILLA leták KW 50/2026 (09.12.2026 – 15.12.2026)](https://view.publitas.com/64070/3592194/pdfs/d271b334-9e41-49ae-9c36-499c26b115b7.pdf)

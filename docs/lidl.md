@@ -1,6 +1,6 @@
 # Lidl Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-12 19:24 CET
+- **Posledná aktualizácia:** 2026-12-12 19:37 CET
 - **Počet položiek:** 29
 - **Zdroj:** [lidl.sk (oficiálne webové akcie) + endpoints.leaflets.schwarz (PDF leták)](https://www.lidl.sk/c/jedlo-a-napoje/s10068374)
 - **Aktuálny leták:** [Aktuálny leták – Platný od 07. 12. 2026 (07.12.2026 – 13.12.2026)](https://assets.leaflets.schwarz/leaflets/pdfs/01a24171-c948-7321-b0a0-71939eeddb34/Aktualny-letak-Platny-od-07-12-2026-01.pdf)
