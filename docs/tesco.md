@@ -1,7 +1,7 @@
 # Tesco Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-12 22:43 CET
-- **Počet položiek:** 268
+- **Posledná aktualizácia:** 2026-12-13 00:15 CET
+- **Počet položiek:** 267
 - **Zdroj:** [zlacnene.sk (prísny filter predajcu: Tesco)](https://www.zlacnene.sk/akciovy-tovar/tesco/sk-potraviny/)
 - **Cenová história:** [90-dňové benchmarky jednotkových cien](./benchmarks.md)
 - **Poznámka:** Overená zhoda predajcu == Tesco na každej karte (odfiltrovaných cudzích/fallback ponúk: 3).
@@ -287,7 +287,7 @@
 | Tchibo Gold Selection 180 g | 180 g | 6,69 € / appka: 5,99 € | 37,17 €/kg | -10 % | do 15.12.2026 | Tesco Clubcard | min 33,28 / med 35,23 (n=2) |
 | Teekanne Magic Winter 6 x 5 vrecúšok, 71,25 g | 71,25 g | 5,39 € / appka: 4,29 € | – | -20 % | do 3.1.2027 | Tesco Clubcard | – |
 
-## Alkoholické nápoje (38)
+## Alkoholické nápoje (37)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -326,7 +326,6 @@
 | Svijany máz 11° plechovka, 0,5l | 0,5l | 0,99 € / appka: 0,69 € | 1,98 €/l | -30 % | do 15.12.2026 | Tesco Clubcard | min 1,38 / med 1,68 (n=2) |
 | Templářské sklepy darčekové balenie, 2x0,75l | 2x0,75l | 13,49 € / appka: 8,99 € | 8,99 €/l | -33 % | do 3.1.2027 | Tesco Clubcard | min 5,99 / med 7,49 (n=2) |
 | Tokaj & Co viac druhov, 0,75l | 0,75l | 6,39 € / appka: 4,79 € | 8,52 €/l | -25 % | do 15.12.2026 | Tesco Clubcard | min 6,39 / med 7,46 (n=2) |
-| Tony's Chocolonely mliečna čokoláda 180 g | 180 g | 5,99 € / appka: 3,99 € | 33,28 €/kg | -33 % | do 12.12.2026 | Tesco Clubcard | min 22,17 / med 27,73 (n=2) |
 | Vaječný sen originál 0,5l | 0,5l | 5,59 € / appka: 3,99 € | 11,18 €/l | -29 % | do 15.12.2026 | Tesco Clubcard | min 7,98 / med 9,58 (n=2) |
 | Zlatý Bažant 73 7 x 0.5l+ krígel' | 7 x 0.5l | 9,99 € / appka: 7,49 € | 2,85 €/l | -25 % | do 3.1.2027 | Tesco Clubcard | min 2,14 / med 2,50 (n=2) |
 

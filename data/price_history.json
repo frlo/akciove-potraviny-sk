@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "window_days": 90,
-  "updated_at": "2026-12-12T22:42:46+01:00",
+  "updated_at": "2026-12-13T00:15:02+01:00",
   "records": [
     {
       "chain": "Kaufland",
@@ -3395,6 +3395,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "cs kuracie kridla 4xca hyz",
+      "display_name": "Cs kuracie krídla ca.",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 3.69,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-09",
+      "valid_to": "2026-12-15",
+      "seen_date": "2026-12-13"
     },
     {
       "chain": "Billa",

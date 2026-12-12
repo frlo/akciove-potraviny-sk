@@ -1,7 +1,7 @@
 # Billa Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-12 22:43 CET
-- **Počet položiek:** 957
+- **Posledná aktualizácia:** 2026-12-13 00:15 CET
+- **Počet položiek:** 955
 - **Zdroj:** [billa.sk oficiálne API (KW 50/2026)](https://www.billa.sk/produkty/leaflet-99000000)
 - **Aktuálny leták:** [BILLA leták KW 50/2026 (09.12.2026 – 15.12.2026)](https://view.publitas.com/64070/3592194/pdfs/d271b334-9e41-49ae-9c36-499c26b115b7.pdf)
 - **Cenová história:** [90-dňové benchmarky jednotkových cien](./benchmarks.md)
@@ -45,7 +45,7 @@
 | Zvol.smot.jog. broskyňa/mango 145 g | 145 g | 0,35 € (pôv. 0,62 €) | 2,41 €/kg | -43 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Čučoriedky 125 g bon via | 125 g | 1,99 € (pôv. 2,69 €) | 15,92 €/kg | -26 % | 09.12.2026 – 15.12.2026 | – | min 14,30 / med 15,04 (n=4) |
 
-## Mäso a hydina (98)
+## Mäso a hydina (99)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -117,6 +117,7 @@
 | Cs kur.stehná celé ca.1,8 kg (4xca.440 g) | 1 kg | 3,69 € (pôv. 4,39 €) | 3,69 €/kg | -15 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Cs kurac.stehná dolné ca.2,4 kg(4xca600g) | 1 kg | 3,95 € (pôv. 4,69 €) | 3,95 €/kg | -15 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Cs kurac.stehná horné ca.2,4 kg(4xca.600 g | 1 kg | 3,95 € (pôv. 4,69 €) | 3,95 €/kg | -15 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
+| Cs kuracie krídla ca.2,4 kg(4xca.600 g)hyz | 1 kg | 3,69 € (pôv. 4,39 €) | 3,69 €/kg | -15 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Cs kuracie pečene ca.3,5 kg(7xca.500 g)hyz | 1 kg | 3,79 € (pôv. 4,49 €) | 3,79 €/kg | -15 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Cs kuracie rezne ca.4,5 kg(7xca.650 g)hyza | 1 kg | 6,95 € (pôv. 8,19 €) | 6,95 €/kg | -15 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Cs kuracie srdcia ca.3,5 kg(7xca.500 g)hyz | 1 kg | 3,79 € (pôv. 4,49 €) | 3,79 €/kg | -15 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
@@ -148,7 +149,7 @@
 | Úd.br.krkovička ca.9,6 kg 75% mecom | 1 kg | 4,99 € (pôv. 6,99 €) | 4,99 €/kg | -28 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Údená lahôdka z karé ca.5,6 kg tauris | 1 kg | 4,99 € (pôv. 6,99 €) | 4,99 €/kg | -28 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 
-## Údeniny a lahôdky (62)
+## Údeniny a lahôdky (60)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -198,8 +199,6 @@
 | Tatrakon morca della 400 g | 400 g | 1,59 € (pôv. 2,29 €) | 3,98 €/kg | -30 % | 09.12.2026 – 15.12.2026 | – | min 3,98 / med 4,48 (n=2) |
 | Tatrakon morca della so syr.400 g | 400 g | 1,59 € (pôv. 2,29 €) | 3,98 €/kg | -30 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Tekov syr delakto neúdený blok 200 g | 200 g | 2,99 € (pôv. 4,25 €) | 14,95 €/kg | -29 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
-| Tekov syr na gril a vypr.neúdený 3x80g | 240 g | 2,99 € (pôv. 3,99 €) | 12,46 €/kg | -25 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
-| Tekov syr na gril a vypr.údený 3x80g | 240 g | 2,99 € (pôv. 3,99 €) | 12,46 €/kg | -25 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Tradicna berto sunka 100 g | 100 g | 1,59 € (pôv. 1,99 €) | 15,90 €/kg | -20 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Tradicna berto sunka morcacia 100 g | 100 g | 1,59 € (pôv. 1,99 €) | 15,90 €/kg | -20 % | 09.12.2026 – 15.12.2026 | – | min 11,90 / med 13,90 (n=2) |
 | Tradicna poctiva sunka 100 g | 100 g | 1,59 € (pôv. 1,99 €) | 15,90 €/kg | -20 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
@@ -246,7 +245,7 @@
 | Treska v majonezovej omac del pik. 140 g | 140 g | 1,39 € (pôv. 1,69 €) | 9,93 €/kg | -17 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Údený losos nórsky plátky vici 100 g | 100 g | 2,99 € (pôv. 4,59 €) | 29,90 €/kg | -34 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 
-## Mliečne výrobky a syry (155)
+## Mliečne výrobky a syry (154)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -386,7 +385,6 @@
 | Tami encián nakladaný v oleji 610 g | 610 g | 5,99 € (pôv. 7,99 €) | 9,82 €/kg | -25 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Tami tatranské maslo 82% 250 g | 250 g | 1,55 € (pôv. 2,99 €) | 6,20 €/kg | -48 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Tami tatranské mlieko 3,6% čerstvé 1 l | 1 l | 1,45 € / appka: 1,15 € | 1,15 €/l | -21 % | 09.12.2026 – 15.12.2026 | BILLA Bonus | nové (n=1) |
-| Tasticka spenát-niva 85 g minit | 85 g | 0,59 € (pôv. 0,79 €) | 6,94 €/kg | -25 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Tatra salko 397 g | 397 g | 1,59 € (pôv. 2,59 €) | 4,01 €/kg | -38 % | 09.12.2026 – 15.12.2026 | – | min 3,76 / med 4,01 (n=3) |
 | Tatra salko karamel 397 g | 397 g | 2,59 € (pôv. 3,39 €) | 6,52 €/kg | -23 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |
 | Tek.salám.syr neúdený blok ca.1 kg | 1 kg | 11,90 € (pôv. 15,50 €) | 11,90 €/kg | -23 % | 09.12.2026 – 15.12.2026 | – | nové (n=1) |

@@ -1,9 +1,9 @@
 # 90-dňové benchmarky jednotkových cien (SK reťazce)
 
-- **Posledná aktualizácia:** 2026-12-12 22:43 CET
+- **Posledná aktualizácia:** 2026-12-13 00:15 CET
 - **Sledované okno:** posledných 90 dní
-- **Počet sledovaných produktov:** 1430 (reprezentatívna vzorka n≥3: 22)
-- **Počet unikátnych akciových záznamov v histórii:** 1676
+- **Počet sledovaných produktov:** 1431 (reprezentatívna vzorka n≥3: 22)
+- **Počet unikátnych akciových záznamov v histórii:** 1677
 - **Jednotky:** všetky ceny sú prepočítané na základnú jednotku `€/kg`, `€/l` alebo `€/ks` (`(PP)` = pevný podiel).
 - **Prehľad reťazcov:** [index.md](./index.md)
 
@@ -53,7 +53,7 @@
 | Zvol.smot.jog. broskyňa/mango | €/kg | 2,41 € (Billa) | 2,41 € | 2,41 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Čučoriedky | €/kg | 14,30 € (Lidl) | 15,04 € | 15,92 € (Billa) | n=4 | 12.12.2026 (Lidl) |
 
-## Mäso a hydina (110)
+## Mäso a hydina (111)
 
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
@@ -112,6 +112,7 @@
 | Cs kur.stehná celé ca. | €/kg | 3,69 € (Billa) | 3,69 € | 3,69 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs kurac.stehná dolné ca. | €/kg | 3,95 € (Billa) | 3,95 € | 3,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs kurac.stehná horné ca. | €/kg | 3,95 € (Billa) | 3,95 € | 3,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Cs kuracie krídla ca. | €/kg | 3,69 € (Billa) | 3,69 € | 3,69 € (Billa) | málo dát (n=1) | 13.12.2026 (Billa) |
 | Cs kuracie pečene ca. | €/kg | 3,79 € (Billa) | 3,79 € | 3,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs kuracie rezne ca. | €/kg | 6,95 € (Billa) | 6,95 € | 6,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs kuracie srdcia ca. | €/kg | 3,79 € (Billa) | 3,79 € | 3,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
