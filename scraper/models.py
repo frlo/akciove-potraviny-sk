@@ -58,6 +58,7 @@ class Offer:
     loyalty_price: float | None = None
     loyalty_note: str = ""
     extra_note: str = ""
+    regular_is_promo: bool = True
 
 
 @dataclass

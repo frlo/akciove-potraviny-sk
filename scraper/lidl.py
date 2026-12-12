@@ -6,6 +6,7 @@ import datetime as dt
 import html as htmllib
 import json
 import re
+from typing import Any
 
 from .http_client import fetch_json, fetch_text
 from .models import (
@@ -23,6 +24,115 @@ TZ_SK = get_sk_tz()
 LIDL_FOOD_URL = "https://www.lidl.sk/c/jedlo-a-napoje/s10068374"
 LIDL_LEAFLET_OVERVIEW_URL = "https://www.lidl.sk/c/online-letak/s10008489"
 SCHWARZ_FLYER_API = "https://endpoints.leaflets.schwarz/v4/flyer"
+
+# Matches regular discount badge texts such as "Ušetri -25%", "Ušetri* -45 ﹪", "Zľava 30 %", "-25 %"
+DISCOUNT_BADGE_RE = re.compile(
+    r"(?:(?:ušetri|zľava|zlava)\*?\s*-?\s*|\B-\s*)(\d{1,2})\s*[%﹪]",
+    re.IGNORECASE,
+)
+
+
+def extract_discount_pct_from_text(text: str | None) -> int | None:
+    """Extract a 1..99 discount percentage from a discount badge/label string."""
+    if not text:
+        return None
+    cleaned = clean_whitespace(text)
+    m = DISCOUNT_BADGE_RE.search(cleaned)
+    if not m:
+        return None
+    pct = int(m.group(1))
+    return pct if 1 <= pct <= 99 else None
+
+
+def _get_default_region_price(obj: dict[str, Any]) -> dict[str, Any]:
+    """Return the default SK region currentPrice dict from regionsPrices/regionsV2."""
+    regions_prices = obj.get("regionsPrices") or {}
+    if not isinstance(regions_prices, dict) or not regions_prices:
+        return {}
+
+    region_price_id: str | None = None
+    regions_v2 = obj.get("regionsV2") or {}
+    if isinstance(regions_v2, dict):
+        for rinfo in regions_v2.values():
+            if isinstance(rinfo, dict) and rinfo.get("isDefault"):
+                rid = rinfo.get("regionPriceId")
+                if rid is not None and str(rid) in regions_prices:
+                    region_price_id = str(rid)
+                    break
+
+    if region_price_id is None:
+        region_price_id = "1" if "1" in regions_prices else next(iter(regions_prices))
+
+    entry = regions_prices.get(region_price_id) or {}
+    return entry.get("currentPrice") or {}
+
+
+def _extract_regular_discount_pct(
+    obj: dict[str, Any],
+    price: float | None,
+    old_price: float | None,
+) -> int | None:
+    """Extract regular (non-Lidl-Plus) discount percentage from all official Lidl sources.
+
+    Priority:
+      1. Numeric `percentageDiscount` in `price.discount` or `regionsPrices.<default>.currentPrice.discount`
+      2. Strikethrough price calculation (`oldPrice` / `deletedPrice` vs `price`)
+      3. Text discount badges (`discountText`, `bargainHintText`, `ribbons`) matching
+         e.g. "Ušetri -25%", "Ušetri* -45 ﹪", "Zľava 20 %", "-35 %"
+    """
+    if price is None:
+        # Lidl Plus-only offer (no regular store price) -> do not report in regular Zľava column
+        return None
+
+    price_obj = obj.get("price") or {}
+    disc_obj = price_obj.get("discount") or {}
+    region_cp = _get_default_region_price(obj)
+    region_disc = region_cp.get("discount") or {}
+
+    # 1. Explicit numeric percentageDiscount
+    for d_src in (disc_obj, region_disc):
+        pct = d_src.get("percentageDiscount")
+        if isinstance(pct, (int, float)) and 1 <= round(pct) <= 99:
+            return int(round(pct))
+
+    # 2. Strikethrough old/deleted price vs regular promo price
+    eff_old = old_price
+    if eff_old is None:
+        for cand in (
+            disc_obj.get("deletedPrice"),
+            region_cp.get("oldPrice"),
+            region_disc.get("deletedPrice"),
+        ):
+            if isinstance(cand, (int, float)) and cand > price:
+                eff_old = float(cand)
+                break
+    if eff_old is not None and eff_old > price > 0:
+        pct = int(round((1.0 - price / eff_old) * 100))
+        if 1 <= pct <= 99:
+            return pct
+
+    # 3. Text discount badges (e.g. "Ušetri -25%", "Ušetri* -45 ﹪", "-30%")
+    text_candidates: list[str] = []
+    for d_src in (disc_obj, region_disc):
+        for key in ("discountText", "bargainHintText"):
+            val = d_src.get(key)
+            if isinstance(val, str) and val.strip():
+                text_candidates.append(val)
+
+    for ribbon in obj.get("ribbons") or []:
+        if isinstance(ribbon, dict):
+            val = ribbon.get("text")
+            if isinstance(val, str) and val.strip():
+                text_candidates.append(val)
+        elif isinstance(ribbon, str) and ribbon.strip():
+            text_candidates.append(ribbon)
+
+    for txt in text_candidates:
+        pct = extract_discount_pct_from_text(txt)
+        if pct is not None:
+            return pct
+
+    return None
 
 
 def _discover_active_leaflet(today: dt.date) -> tuple[str, str, str]:
@@ -74,7 +184,6 @@ def _discover_active_leaflet(today: dt.date) -> tuple[str, str, str]:
 
 def _map_lidl_category(won_cat: str, name: str) -> str:
     by_name = classify_food_category(name)
-    # Name classifier catches obvious Lidl backend misfilings (e.g. Kurča celé under dairy, Kapor under vegetables)
     if by_name in ("Ryby a morské plody", "Mäso a hydina", "Údeniny a lahôdky", "Alkoholické nápoje"):
         return by_name
     low = (won_cat or "").lower()
@@ -111,7 +220,6 @@ def _format_base_price(bp_obj: dict | None) -> str:
     txt = clean_whitespace(bp_obj.get("text") or "")
     if not txt:
         return ""
-    # Normalize "1 kg = 6,72/PP" -> "6,72 €/kg (PP)"
     m_pp = re.match(r"1\s*(kg|l)\s*=\s*([0-9,]+)\s*/\s*PP$", txt, re.I)
     if m_pp:
         return f"{m_pp.group(2)} €/{m_pp.group(1).lower()} (PP)"
@@ -134,7 +242,6 @@ def _extract_validity(obj: dict, today: dt.date) -> tuple[str, str, dt.date | No
             d2 = dt.datetime.fromtimestamp(vt_ts, tz=TZ_SK).date()
             return d1.strftime("%d.%m.%Y"), d2.strftime("%d.%m.%Y"), d2
 
-    # Fallback: parse badge text like "V predajniach iba 10.12. - 13.12."
     badges = (sa.get("badgeInfo") or {}).get("badges") or []
     for b in badges:
         txt = b.get("text") or ""
@@ -152,12 +259,84 @@ def _extract_validity(obj: dict, today: dt.date) -> tuple[str, str, dt.date | No
     return "", "", None
 
 
+def parse_lidl_item(obj: dict[str, Any], today: dt.date) -> Offer | None:
+    """Parse a single Lidl `data-grid-data` JSON dict into a normalized Offer."""
+    if obj.get("category") != "Food":
+        return None
+
+    raw_title = clean_whitespace(obj.get("fullTitle") or obj.get("title") or "")
+    name = re.sub(r"^[-–•]+\s*", "", raw_title).strip()
+    if not name or is_non_food_name(name):
+        return None
+
+    vf, vt, end_date = _extract_validity(obj, today)
+    if end_date is not None and end_date < today:
+        return None
+
+    price_obj = obj.get("price") or {}
+    raw_price = price_obj.get("price")
+    price = float(raw_price) if isinstance(raw_price, (int, float)) else None
+
+    raw_old = price_obj.get("oldPrice")
+    old_price = float(raw_old) if isinstance(raw_old, (int, float)) else None
+
+    packaging = clean_whitespace((price_obj.get("packaging") or {}).get("text") or "")
+    unit_price = _format_base_price(price_obj.get("basePrice"))
+
+    # Regular discount only (never mixes in Lidl Plus highlightText, never invents old_price)
+    disc_pct = _extract_regular_discount_pct(obj, price=price, old_price=old_price)
+
+    # Lidl Plus offer details stay cleanly separated in loyalty fields
+    lp_list = obj.get("lidlPlus") or []
+    loyalty_price: float | None = None
+    loyalty_note = ""
+    if lp_list:
+        lp0 = lp_list[0]
+        lp_price_obj = lp0.get("price") or {}
+        raw_lp = lp_price_obj.get("price")
+        if isinstance(raw_lp, (int, float)):
+            loyalty_price = float(raw_lp)
+        lp_text = clean_whitespace(lp0.get("lidlPlusText") or "s Lidl Plus")
+        lp_hi = clean_whitespace(lp0.get("highlightText") or "")
+        loyalty_note = f"{lp_text} ({lp_hi})" if lp_hi else lp_text
+        if not packaging:
+            packaging = clean_whitespace((lp_price_obj.get("packaging") or {}).get("text") or "")
+        if not unit_price:
+            unit_price = _format_base_price(lp_price_obj.get("basePrice"))
+
+    if price is None and loyalty_price is None:
+        return None
+
+    if not packaging:
+        packaging = extract_packaging_from_text(name)
+
+    if not unit_price:
+        unit_price = compute_unit_price(price if price is not None else loyalty_price, packaging)
+
+    won_cat = (obj.get("keyfacts") or {}).get("wonCategoryPrimary") or ""
+    cat = _map_lidl_category(won_cat, name)
+
+    return Offer(
+        store="Lidl",
+        name=name,
+        category=cat,
+        packaging=packaging,
+        price=price,
+        old_price=old_price,
+        unit_price=unit_price,
+        discount_pct=disc_pct,
+        valid_from=vf,
+        valid_to=vt,
+        loyalty_price=loyalty_price,
+        loyalty_note=loyalty_note,
+    )
+
+
 def scrape_lidl(today: dt.date | None = None) -> StoreResult:
     today = today or dt.date.today()
     print("[Lidl] Zisťujem aktuálny leták z endpoints.leaflets.schwarz...", flush=True)
     leaflet_title, leaflet_validity, leaflet_pdf_url = _discover_active_leaflet(today)
 
-    # Discover dynamic store promo links + main food category
     urls_to_crawl = [LIDL_FOOD_URL]
     try:
         home_html = fetch_text("https://www.lidl.sk/", timeout=15)
@@ -198,81 +377,9 @@ def scrape_lidl(today: dt.date | None = None) -> StoreResult:
                     continue
                 seen_ids.add(pid)
 
-                raw_title = clean_whitespace(obj.get("fullTitle") or obj.get("title") or "")
-                name = re.sub(r"^[-–•]+\s*", "", raw_title).strip()
-                if not name or is_non_food_name(name):
-                    continue
-
-                vf, vt, end_date = _extract_validity(obj, today)
-                # Skip expired offers
-                if end_date is not None and end_date < today:
-                    continue
-
-                price_obj = obj.get("price") or {}
-                price = price_obj.get("price")
-                old_price = price_obj.get("oldPrice")
-                disc_obj = price_obj.get("discount") or {}
-                disc_pct = disc_obj.get("percentageDiscount")
-                if isinstance(disc_pct, (int, float)) and disc_pct > 0:
-                    disc_pct = int(round(disc_pct))
-                else:
-                    disc_pct = None
-
-                packaging = clean_whitespace((price_obj.get("packaging") or {}).get("text") or "")
-                unit_price = _format_base_price(price_obj.get("basePrice"))
-
-                # Lidl Plus offer details
-                lp_list = obj.get("lidlPlus") or []
-                loyalty_price: float | None = None
-                loyalty_note = ""
-                if lp_list:
-                    lp0 = lp_list[0]
-                    lp_price_obj = lp0.get("price") or {}
-                    loyalty_price = lp_price_obj.get("price")
-                    lp_text = clean_whitespace(lp0.get("lidlPlusText") or "s Lidl Plus")
-                    lp_hi = clean_whitespace(lp0.get("highlightText") or "")
-                    loyalty_note = f"{lp_text} ({lp_hi})" if lp_hi else lp_text
-                    if not packaging:
-                        packaging = clean_whitespace((lp_price_obj.get("packaging") or {}).get("text") or "")
-                    if not unit_price:
-                        unit_price = _format_base_price(lp_price_obj.get("basePrice"))
-                    if disc_pct is None and lp_hi:
-                        m_pct = re.search(r"-(\d+)\s*%", lp_hi)
-                        if m_pct:
-                            disc_pct = int(m_pct.group(1))
-
-                if price is None and loyalty_price is None:
-                    continue
-
-                if not packaging:
-                    packaging = extract_packaging_from_text(name)
-
-                # Compute discount if missing and both prices exist
-                if disc_pct is None and old_price and price and old_price > price:
-                    disc_pct = int(round((1.0 - price / old_price) * 100))
-
-                if not unit_price:
-                    unit_price = compute_unit_price(price if price is not None else loyalty_price, packaging)
-
-                won_cat = (obj.get("keyfacts") or {}).get("wonCategoryPrimary") or ""
-                cat = _map_lidl_category(won_cat, name)
-
-                offers.append(
-                    Offer(
-                        store="Lidl",
-                        name=name,
-                        category=cat,
-                        packaging=packaging,
-                        price=float(price) if price is not None else None,
-                        old_price=float(old_price) if old_price is not None else None,
-                        unit_price=unit_price,
-                        discount_pct=disc_pct,
-                        valid_from=vf,
-                        valid_to=vt,
-                        loyalty_price=float(loyalty_price) if loyalty_price is not None else None,
-                        loyalty_note=loyalty_note,
-                    )
-                )
+                offer = parse_lidl_item(obj, today=today)
+                if offer is not None:
+                    offers.append(offer)
 
             if len(grid_raw) < 12:
                 break

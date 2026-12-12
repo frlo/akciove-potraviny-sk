@@ -1,4 +1,4 @@
-"""Main entry point: scrapes Lidl, Kaufland, Tesco, and Billa SK and writes clean Markdown."""
+"""Main entry point: scrapes Lidl, Kaufland, Tesco, and Billa SK, updates 90d history, writes Markdown."""
 
 from __future__ import annotations
 
@@ -9,6 +9,7 @@ import time
 from pathlib import Path
 
 from scraper.billa import scrape_billa
+from scraper.history import compute_benchmarks, update_price_history
 from scraper.lidl import scrape_lidl
 from scraper.markdown_gen import write_site_outputs
 from scraper.models import StoreResult, get_sk_tz
@@ -30,6 +31,11 @@ def main() -> int:
         "--out",
         default="docs",
         help="Výstupný adresár pre vygenerované .md súbory (predvolene: docs)",
+    )
+    parser.add_argument(
+        "--history",
+        default="data/price_history.json",
+        help="Cesta k JSON súboru s 90-dňovou históriou cien (predvolene: data/price_history.json)",
     )
     parser.add_argument(
         "--stores",
@@ -70,14 +76,36 @@ def main() -> int:
             print(f"[CHYBA] {slug} zlyhal po {elapsed:.1f}s: {exc}", flush=True)
             failed.append(f"{slug} ({exc})")
 
+    history_path = Path(args.history)
+    all_records, added, pruned = update_price_history(
+        results,
+        history_path,
+        today=today,
+        now_iso=now.isoformat(timespec="seconds"),
+    )
+    benchmarks = compute_benchmarks(all_records)
+    print(
+        f"[História] {history_path}: +{added} nových, -{pruned} expirovaných (>90d), "
+        f"spolu {len(all_records)} záznamov ({len(benchmarks)} produktov)",
+        flush=True,
+    )
+
     out_dir = Path(args.out)
-    write_site_outputs(results, out_dir=out_dir, updated_at=now)
+    write_site_outputs(
+        results,
+        out_dir=out_dir,
+        updated_at=now,
+        benchmarks=benchmarks,
+        history_record_count=len(all_records),
+    )
     total_elapsed = time.monotonic() - t0
     print(f"=== Hotovo za {total_elapsed:.1f}s. Výstup uložený do: {out_dir.resolve()} ===", flush=True)
 
     for res in results:
         fsize = (out_dir / f"{res.slug}.md").stat().st_size
         print(f"  - {res.slug}.md: {len(res.offers):4d} položiek ({fsize / 1024:.1f} KB)", flush=True)
+    bm_size = (out_dir / "benchmarks.md").stat().st_size
+    print(f"  - benchmarks.md: {len(benchmarks):4d} produktov ({bm_size / 1024:.1f} KB)", flush=True)
 
     if failed:
         print(f"[UPOZORNENIE] Problémové reťazce: {', '.join(failed)}", flush=True)

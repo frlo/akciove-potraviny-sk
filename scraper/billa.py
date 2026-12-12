@@ -260,14 +260,13 @@ def scrape_billa(today: dt.date | None = None) -> StoreResult:
             reg_tags = reg.get("tags") or []
             loy_tags = loy.get("tags") or []
 
-            is_promo = bool(
+            regular_is_promo = bool(
                 disc_pct
                 or crossed_cents
-                or loy_val_cents
                 or ("SO" in reg_tags)
-                or ("SO" in loy_tags)
-                or item.get("inPromotion")
+                or (item.get("inPromotion") and not loy_val_cents)
             )
+            is_promo = bool(regular_is_promo or loy_val_cents or ("SO" in loy_tags))
             if not is_promo:
                 skipped_non_promo += 1
                 continue
@@ -318,6 +317,7 @@ def scrape_billa(today: dt.date | None = None) -> StoreResult:
                     valid_to=valid_to,
                     loyalty_price=loyalty_price,
                     loyalty_note=loyalty_note,
+                    regular_is_promo=regular_is_promo,
                 )
             )
 
