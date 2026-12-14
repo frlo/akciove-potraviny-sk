@@ -1,9 +1,9 @@
 # 90-dňové benchmarky jednotkových cien (SK reťazce)
 
-- **Posledná aktualizácia:** 2026-12-13 00:15 CET
+- **Posledná aktualizácia:** 2026-12-14 23:13 CET
 - **Sledované okno:** posledných 90 dní
-- **Počet sledovaných produktov:** 1431 (reprezentatívna vzorka n≥3: 22)
-- **Počet unikátnych akciových záznamov v histórii:** 1677
+- **Počet sledovaných produktov:** 1440 (reprezentatívna vzorka n≥3: 39)
+- **Počet unikátnych akciových záznamov v histórii:** 1811
 - **Jednotky:** všetky ceny sú prepočítané na základnú jednotku `€/kg`, `€/l` alebo `€/ks` (`(PP)` = pevný podiel).
 - **Prehľad reťazcov:** [index.md](./index.md)
 
@@ -27,7 +27,7 @@
 | Koktejlové paradajky kríčkové | €/kg | 2,78 € (Lidl) | 2,88 € | 2,98 € (Lidl) | málo dát (n=2) | 12.12.2026 (Lidl) |
 | Kvas.kapusta v slan.nál. | €/kg | 1,13 € (Billa) | 1,13 € | 1,13 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Maliny | €/kg | 15,12 € (Tesco) | 16,72 € | 18,32 € (Billa) | n=3 | 12.12.2026 (Billa) |
-| Mandarínky Klementínky | €/kg | 1,19 € (Lidl) | 1,24 € | 1,29 € (Lidl) | málo dát (n=2) | 12.12.2026 (Lidl) |
+| Mandarínky Klementínky | €/kg | 0,79 € (Lidl) | 1,09 € | 1,29 € (Lidl) | n=4 | 14.12.2026 (Lidl) |
 | Mandarínky voľné | €/kg | 0,99 € (Tesco) | 1,29 € | 1,39 € (Billa) | n=3 | 12.12.2026 (Tesco) |
 | Mango | €/ks | 1,79 € (Billa) | 1,79 € | 1,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Mrkva | €/kg | 0,75 € (Tesco) | 0,75 € | 0,75 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
@@ -58,48 +58,48 @@
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
 | (r) bravčová panenka (73) | €/kg | 5,99 € (Billa) | 5,99 € | 5,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (r) bravčový guláš zo stehna | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| (r) bravčový guláš zo stehna | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | (r) klobásy na údenie alebo pečenie | €/kg | 5,05 € (Billa) | 5,05 € | 5,05 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | (r) mb bravč. karé bk plátky | €/kg | 3,79 € (Billa) | 3,79 € | 3,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (r) mb bravč.stehno vcelku bk (70) | €/kg | 3,59 € (Billa) | 3,59 € | 3,59 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (r) vb br.rezne zo stehna (11) | €/kg | 3,89 € (Billa) | 3,89 € | 3,89 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| (r) mb bravč.stehno vcelku bk (70) | €/kg | 3,19 € (Billa) | 3,39 € | 3,59 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| (r) vb br.rezne zo stehna (11) | €/kg | 3,49 € (Billa) | 3,69 € | 3,89 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | (r) vb bravč. karé bk plátky | €/kg | 3,49 € (Billa) | 3,49 € | 3,49 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (r) vb bravč. stehno bk vcelku (166) | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| (r) vb bravč. stehno bk vcelku (166) | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | (r) vb bravč.karé bk v celku | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | (r) vb hovädzie zadné bk | €/kg | 12,50 € (Billa) | 12,50 € | 12,50 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | (vr) bravč. karé bk minutový steak | €/kg | 3,49 € (Billa) | 3,49 € | 3,49 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (vr) bravčový guláš zo stehna | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (vr) kuracie rezne | €/kg | 4,79 € (Billa) | 4,79 € | 4,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| (vr) bravčový guláš zo stehna | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| (vr) kuracie rezne | €/kg | 4,79 € (Billa) | 4,84 € | 4,89 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | (vr) kuracie stehná celé | €/kg | 3,19 € (Billa) | 3,19 € | 3,19 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (vr) mb bravč.stehno vcelku bk (70) | €/kg | 3,59 € (Billa) | 3,59 € | 3,59 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (vr) vb br.rezne zo stehna (11) | €/kg | 3,89 € (Billa) | 3,89 € | 3,89 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| (vr) vb bravč. stehno bk vcelku (166) | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| (vr) mb bravč.stehno vcelku bk (70) | €/kg | 3,19 € (Billa) | 3,39 € | 3,59 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| (vr) vb br.rezne zo stehna (11) | €/kg | 3,49 € (Billa) | 3,69 € | 3,89 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| (vr) vb bravč. stehno bk vcelku (166) | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | (vr) vb bravč.karé bk v celku | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | (vr) vb hovädzie zadné bk | €/kg | 12,50 € (Billa) | 12,50 € | 12,50 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Akcia brav.karé bez kosti ca. | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Akcia bravcové stehno ca. | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Akcia bravcové stehno ca. | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Akcia bravčová panenka ca | €/kg | 5,99 € (Billa) | 5,99 € | 5,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Angus Striploin Steak | €/kg | 33,96 € (Lidl) | 33,96 € | 33,96 € (Lidl) | málo dát (n=1) | 12.12.2026 (Lidl) |
 | br.karé bk bal.pult | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Br.koleno predné s kosťou vb ca | €/kg | 3,29 € (Billa) | 3,29 € | 3,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Br.koleno predné s kosťou vb ca | €/kg | 3,29 € (Billa) | 3,75 € | 4,20 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | br.stehno svk pult/bal.pult ca. | €/kg | 5,89 € (Billa) | 5,89 € | 5,89 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | brav.karé bk svk pult/bal.pult | €/kg | 6,45 € (Billa) | 6,45 € | 6,45 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | brav.koleno predné bal./ vr pult | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | brav.koleno zadné bal.pult ca. | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| brav.stehno bal.pult ca. | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| brav.stehno bal.pult ca. | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | bravcové koleno predné pult | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | bravcové koleno zadné pult | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Bravcové koleno zadné vak.bal. ca | €/kg | 3,29 € (Billa) | 3,29 € | 3,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Bravcové koleno zadné vak.bal. ca | €/kg | 3,29 € (Billa) | 3,34 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Bravcové mäsité rebrá oa ca. | €/kg | 4,49 € (Billa) | 4,49 € | 4,49 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | bravcové nozicky bal.pult ca. | €/kg | 2,27 € (Billa) | 2,27 € | 2,27 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Bravcové srdce oa ca. | €/kg | 3,55 € (Billa) | 3,55 € | 3,55 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | bravč. karé bez kosti vcelku pult | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | bravč.plece svk.pult/bal.pult ca. | €/kg | 5,59 € (Billa) | 5,59 € | 5,59 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| bravč.stehno bk vcelku pult | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| bravč.stehno bk vcelku pult | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Bravčová krkovička bez kosti | €/kg | 3,99 € (Tesco) | 4,49 € | 4,99 € (Tesco) | n=3 | 12.12.2026 (Tesco) |
 | Bravčová panenka 363 pult | €/kg | 5,99 € (Billa) | 5,99 € | 5,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Bravčové karé bez kosti 363 pult | €/kg | 2,99 € (Billa) | 2,99 € | 4,29 € (Tesco) | n=3 | 12.12.2026 (Lidl) |
-| Bravčové stehno bez kosti 363 pult | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Bravčové stehno bez kosti 363 pult | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Cs brav. stehno bez kosti vc oa ca. | €/kg | 5,89 € (Billa) | 5,89 € | 5,89 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs bravčová krkovička bk vc oa ca. | €/kg | 5,69 € (Billa) | 5,69 € | 5,69 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs bravčová panenka v celku oa ca. | €/kg | 9,75 € (Billa) | 9,75 € | 9,75 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -144,7 +144,7 @@
 | mleté mäso hov.zadné rozr.pult | €/kg | 12,50 € (Billa) | 12,50 € | 12,50 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | mleté mäso z brav. karé roz.pulty | €/kg | 2,99 € (Billa) | 2,99 € | 2,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | mleté mäso z brav. panenky roz.pup. | €/kg | 5,99 € (Billa) | 5,99 € | 5,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| mleté mäso z brav. stehna rozr.pult | €/kg | 3,39 € (Billa) | 3,39 € | 3,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| mleté mäso z brav. stehna rozr.pult | €/kg | 2,99 € (Billa) | 3,19 € | 3,39 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Mletý prípravok z hovädzieho mäsa oa440g | €/kg | 11,34 € (Billa) | 11,34 € | 11,34 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Morčacie horné stehno bkk ca. | €/kg | 6,39 € (Billa) | 6,39 € | 6,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Morčacie prsia | €/kg | 8,29 € (Tesco) | 8,29 € | 8,29 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
@@ -169,7 +169,7 @@
 | Údená lahôdka z karé ca. | €/kg | 4,99 € (Billa) | 4,99 € | 4,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Šunkové koleno | €/kg | 4,40 € (Kaufland) | 4,40 € | 4,40 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 
-## Údeniny a lahôdky (107)
+## Údeniny a lahôdky (108)
 
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
@@ -192,7 +192,7 @@
 | Chilli šunka | €/kg | 6,90 € (Kaufland) | 6,90 € | 6,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Chopok saláma ca. | €/kg | 10,90 € (Billa) | 10,90 € | 10,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Chute slovenska parížsky šalát | €/kg | 6,36 € (Billa) | 6,36 € | 6,36 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Chute slovenska spisske parky | €/kg | 9,56 € (Billa) | 9,56 € | 9,56 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Chute slovenska spisske parky | €/kg | 8,36 € (Billa) | 8,96 € | 9,56 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Detské párky bez e ca. | €/kg | 9,90 € (Billa) | 9,90 € | 9,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Diabolský šalát ca. | €/kg | 6,60 € (Billa) | 6,60 € | 6,60 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Galbani Mozzarella | €/kg | 6,32 € (Tesco) | 7,12 € | 7,92 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
@@ -201,10 +201,10 @@
 | Gazdovské zemiak. lupienky slanina70g | €/kg | 17,00 € (Billa) | 17,00 € | 17,00 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Gourmet paštéta s kur.mäsom 2x57g | €/kg | 16,58 € (Billa) | 16,58 € | 16,58 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Gurman sunka | €/kg | 15,90 € (Billa) | 15,90 € | 15,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Hamé bôčiková paštéta al | €/kg | 7,29 € (Billa) | 7,29 € | 7,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Hamé májka al | €/kg | 7,29 € (Billa) | 7,29 € | 7,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Hamé bôčiková paštéta al | €/kg | 7,29 € (Billa) | 7,71 € | 8,13 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Hamé májka al | €/kg | 7,29 € (Billa) | 7,71 € | 8,13 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Hamé nátierka | €/kg | 6,58 € (Kaufland) | 6,58 € | 6,58 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Hamé svačinka al | €/kg | 7,29 € (Billa) | 7,29 € | 7,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Hamé svačinka al | €/kg | 7,29 € (Billa) | 7,71 € | 8,13 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Husacia paštéta ella | €/kg | 16,36 € (Billa) | 16,36 € | 16,36 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Huspenina | €/kg | 8,22 € (Kaufland) | 8,22 € | 8,22 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | K-Classic Schwarzwaldská šunka sušené mäso | €/kg | 11,50 € (Kaufland) | 11,50 € | 11,50 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
@@ -240,11 +240,12 @@
 | Pečený bravčový bôčik 71/175410-balic | €/kg | 16,90 € (Billa) | 16,90 € | 16,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Pečeňová paštéta terra | €/kg | 8,91 € (Billa) | 8,91 € | 8,91 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Pick Zimná saláma | €/kg | 21,16 € (Kaufland) | 21,16 € | 21,16 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
+| Pirátske párky | €/kg | 5,00 € (Lidl) | 5,00 € | 5,00 € (Lidl) | málo dát (n=1) | 14.12.2026 (Lidl) |
 | Poctivé párky ca. | €/kg | 11,90 € (Billa) | 12,18 € | 12,45 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
 | Prava susena sunka | €/kg | 15,90 € (Billa) | 15,90 € | 15,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Radoma šalát | €/kg | 2,59 € (Kaufland) | 2,59 € | 2,59 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Salmon onigiri | €/kg | 18,25 € (Billa) | 18,25 € | 18,25 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Spišské párky 80% ca. | €/kg | 8,90 € (Billa) | 8,90 € | 8,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Spišské párky 80% ca. | €/kg | 8,90 € (Billa) | 9,40 € | 9,90 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Tatrakon morca della | €/kg | 3,98 € (Billa) | 4,48 € | 4,98 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
 | Tatrakon morca della so syr. | €/kg | 3,98 € (Billa) | 3,98 € | 3,98 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Tauris Gemer mix | €/kg | 15,87 € (Tesco) | 16,93 € | 18,00 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
@@ -266,7 +267,7 @@
 | Viedenské párky | €/kg | 5,90 € (Kaufland) | 5,90 € | 5,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Vip premium šunka ca. | €/kg | 11,90 € (Billa) | 11,90 € | 11,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Vodňanské kuře Kuracie párky | €/kg | 2,86 € (Kaufland) | 2,86 € | 2,86 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Vysočina saláma ca. | €/kg | 5,90 € (Billa) | 5,90 € | 5,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Vysočina saláma ca. | €/kg | 5,90 € (Billa) | 6,40 € | 6,90 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Wrap caesar | €/kg | 15,01 € (Billa) | 15,01 € | 15,01 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Z lásky k tradícii Kuracia šunka | €/kg | 11,90 € (Kaufland) | 11,90 € | 11,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Z lásky k tradícii Slovenská šunka | €/kg | 9,90 € (Kaufland) | 9,90 € | 9,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
@@ -281,12 +282,14 @@
 | Šunka od kosti Selection | €/kg | 8,90 € (Kaufland) | 8,90 € | 8,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Šunková saláma | €/kg | 5,40 € (Kaufland) | 5,40 € | 5,40 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 
-## Ryby a morské plody (34)
+## Ryby a morské plody (36)
 
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
 | Aljašská treska | €/kg | 6,65 € (Lidl) | 6,69 € | 6,72 € (Lidl) (PP) | málo dát (n=2) | 12.12.2026 (Lidl) |
+| Biele tigrie krevety | €/kg | 14,98 € (Lidl) | 14,98 € | 14,98 € (Lidl) | málo dát (n=1) | 14.12.2026 (Lidl) |
 | Billa krevety lúpané | €/kg | 12,66 € (Billa) | 12,66 € | 12,66 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Celá fileta z lososa | €/kg | 12,90 € (Lidl) | 13,40 € | 13,90 € (Lidl) | málo dát (n=2) | 14.12.2026 (Lidl) |
 | Filé z lososa 3x100g krabička | €/kg | 13,30 € (Billa) | 13,30 € | 13,30 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
 | Giana tuniakový šalát exotic | €/kg | 5,74 € (Billa) | 5,74 € | 5,74 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Giana tuniakový šalát italiano | €/kg | 5,74 € (Billa) | 5,74 € | 5,74 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -315,12 +318,12 @@
 | Tesco losos | €/kg | 14,90 € (Tesco) | 14,90 € | 14,90 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
 | Treska | €/kg | 6,90 € (Billa) | 6,90 € | 6,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Treska | €/kg | 4,40 € (Kaufland) | 4,40 € | 4,40 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Treska surimi exklusiv | €/kg | 8,82 € (Billa) | 8,82 € | 8,82 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Treska surimi exklusiv | €/kg | 8,82 € (Billa) | 9,93 € | 11,04 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Treska v majonezovej omac del pik. | €/kg | 9,93 € (Billa) | 9,93 € | 9,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Údený losos nórsky plátky vici | €/kg | 29,90 € (Billa) | 29,90 € | 29,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Čerstvá ryba Celá fileta z lososa | €/kg | 12,90 € (Lidl) | 13,40 € | 13,90 € (Lidl) | málo dát (n=2) | 12.12.2026 (Lidl) |
 
-## Mliečne výrobky a syry (219)
+## Mliečne výrobky a syry (221)
 
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
@@ -334,23 +337,23 @@
 | Bombastico Pagáčiky | €/kg | 4,98 € (Kaufland) | 4,98 € | 4,98 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Cottage Cheese Čerstvý syr | €/kg | 7,72 € (Kaufland) | 7,72 € | 7,72 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Danone Activia | €/kg | 3,75 € (Tesco) | 3,75 € | 3,75 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
-| Danone activia biela | €/kg | 4,08 € (Billa) | 4,12 € | 4,15 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
-| Danone activia biela sladká | €/kg | 4,08 € (Billa) | 4,12 € | 4,15 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
-| Danone activia jahoda | €/kg | 4,08 € (Billa) | 4,12 € | 4,15 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
+| Danone activia biela | €/kg | 4,08 € (Billa) | 4,36 € | 4,92 € (Billa) | n=4 | 14.12.2026 (Billa) |
+| Danone activia biela sladká | €/kg | 4,08 € (Billa) | 4,36 € | 4,92 € (Billa) | n=4 | 14.12.2026 (Billa) |
+| Danone activia jahoda | €/kg | 4,08 € (Billa) | 4,36 € | 4,92 € (Billa) | n=4 | 14.12.2026 (Billa) |
 | Danone activia jogurt biely | €/kg | 4,25 € (Billa) | 4,25 € | 4,25 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia kefír biely | €/kg | 3,18 € (Billa) | 3,18 € | 3,18 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia kefír jahoda | €/kg | 3,18 € (Billa) | 3,18 € | 3,18 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia kefír čučoriedka | €/kg | 3,18 € (Billa) | 3,18 € | 3,18 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia marhuľa | €/kg | 4,08 € (Billa) | 4,08 € | 4,08 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia mix ovocná/cereal. | €/kg | 4,08 € (Billa) | 4,08 € | 4,08 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia mix čuč/višňa | €/kg | 4,08 € (Billa) | 4,08 € | 4,08 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Danone activia kefír biely | €/kg | 3,18 € (Billa) | 3,36 € | 3,54 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia kefír jahoda | €/kg | 3,18 € (Billa) | 3,36 € | 3,54 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia kefír čučoriedka | €/kg | 3,18 € (Billa) | 3,36 € | 3,54 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia marhuľa | €/kg | 4,08 € (Billa) | 4,50 € | 4,92 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia mix ovocná/cereal. | €/kg | 4,08 € (Billa) | 4,50 € | 4,92 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia mix čuč/višňa | €/kg | 4,08 € (Billa) | 4,50 € | 4,92 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Danone activia mix&go gran. s medom | €/kg | 7,21 € (Billa) | 7,21 € | 7,21 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia multicereálie | €/kg | 4,08 € (Billa) | 4,12 € | 4,15 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
-| Danone activia nápoj bez cukru | €/kg | 3,67 € (Billa) | 3,67 € | 3,67 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia nápoj cereálie | €/kg | 3,67 € (Billa) | 3,67 € | 3,67 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia nápoj jahoda/kiwi | €/kg | 3,54 € (Billa) | 3,54 € | 3,54 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia nápoj lesné ovocie | €/kg | 3,54 € (Billa) | 3,54 € | 3,54 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Danone activia nápoj mal./gran.jab. | €/kg | 3,54 € (Billa) | 3,54 € | 3,54 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Danone activia multicereálie | €/kg | 4,08 € (Billa) | 4,36 € | 4,92 € (Billa) | n=4 | 14.12.2026 (Billa) |
+| Danone activia nápoj bez cukru | €/kg | 3,30 € (Billa) | 3,48 € | 3,67 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia nápoj cereálie | €/kg | 3,30 € (Billa) | 3,48 € | 3,67 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia nápoj jahoda/kiwi | €/kg | 3,18 € (Billa) | 3,36 € | 3,54 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia nápoj lesné ovocie | €/kg | 3,18 € (Billa) | 3,36 € | 3,54 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Danone activia nápoj mal./gran.jab. | €/kg | 3,18 € (Billa) | 3,36 € | 3,54 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Dr. Oetker Extrakt bourbon vanilka | €/l | 65,43 € (Kaufland) | 65,43 € | 65,43 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Eidam XXL | €/kg | 5,37 € (Lidl) | 5,37 € | 5,37 € (Lidl) | málo dát (n=1) | 12.12.2026 (Lidl) |
 | Encián 110gr | €/kg | 8,09 € (Billa) | 8,09 € | 8,09 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -385,14 +388,15 @@
 | Kleopatra Light Polotvrdý syr | €/kg | 8,90 € (Kaufland) | 8,90 € | 8,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Kluknavská mliekareň Bryndza | €/kg | 9,98 € (Kaufland) | 9,98 € | 9,98 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Koliba Pološtiepok parený syr | €/kg | 10,53 € (Kaufland) | 10,53 € | 10,53 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
+| Laktofree mlieko 3,5% | €/l | 1,20 € (Lidl) | 1,20 € | 1,20 € (Lidl) | málo dát (n=1) | 14.12.2026 (Lidl) |
 | Leerdammer Finesse | €/kg | 17,37 € (Tesco) | 24,00 € | 30,62 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Leerdammer lightlife | €/kg | 12,44 € (Billa) | 12,44 € | 12,44 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Leerdammer original | €/kg | 12,44 € (Billa) | 12,44 € | 12,44 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Leerdammer original blok | €/kg | 14,65 € (Billa) | 14,65 € | 14,65 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Leerdammer original finesse plátky | €/kg | 18,63 € (Billa) | 18,63 € | 18,63 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Leerdammer original tavený syr | €/kg | 15,92 € (Billa) | 15,92 € | 15,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Leerdammer plátky | €/kg | 14,90 € (Billa) | 14,90 € | 14,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Leerdammer plátky light | €/kg | 14,90 € (Billa) | 14,90 € | 14,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Leerdammer original finesse plátky | €/kg | 18,63 € (Billa) | 19,25 € | 19,88 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Leerdammer original tavený syr | €/kg | 15,92 € (Billa) | 17,12 € | 18,32 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Leerdammer plátky | €/kg | 14,90 € (Billa) | 15,90 € | 16,90 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Leerdammer plátky light | €/kg | 14,90 € (Billa) | 15,90 € | 16,90 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Leerdammer Trio | €/kg | 18,32 € (Kaufland) | 18,32 € | 18,32 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Liptov bryndza 110gr | €/kg | 12,64 € (Billa) | 12,64 € | 12,64 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Liptov bryndza bez laktózy | €/kg | 18,09 € (Billa) | 18,09 € | 18,09 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -402,8 +406,8 @@
 | Liptov parenica neúdená | €/kg | 12,75 € (Billa) | 12,75 € | 12,75 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Liptov parenica údená | €/kg | 13,24 € (Billa) | 13,24 € | 13,24 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Liptov pološtiepok udený | €/kg | 16,81 € (Billa) | 16,81 € | 16,81 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Lučina | €/kg | 11,06 € (Billa) | 11,32 € | 11,58 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
-| Lučina jarná pážítka | €/kg | 11,58 € (Billa) | 11,58 € | 11,58 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Lučina | €/kg | 10,75 € (Billa) | 11,06 € | 11,58 € (Billa) | n=3 | 14.12.2026 (Billa) |
+| Lučina jarná pážítka | €/kg | 10,75 € (Billa) | 11,16 € | 11,58 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Lučina kozia natur | €/kg | 16,60 € (Billa) | 16,60 € | 16,60 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Lučina sveží žervé | €/kg | 9,88 € (Billa) | 9,88 € | 9,88 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Lučina sveží žervé s pažítkou | €/kg | 9,88 € (Billa) | 9,88 € | 9,88 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -421,11 +425,11 @@
 | Milsy Syrový kapor | €/kg | 9,43 € (Kaufland) | 9,43 € | 9,43 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Mlekovita Mlieko | €/l | 0,69 € (Kaufland) | 0,69 € | 0,69 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | MONTANA | €/kg | 8,90 € (Kaufland) | 8,90 € | 8,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Mullermilch banán | €/kg | 1,80 € (Billa) | 1,80 € | 1,80 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Mullermilch jahoda | €/kg | 1,80 € (Billa) | 1,80 € | 1,80 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Mullermilch limited | €/kg | 1,80 € (Billa) | 1,80 € | 1,80 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Mullermilch banán | €/kg | 1,80 € (Billa) | 1,89 € | 1,98 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Mullermilch jahoda | €/kg | 1,80 € (Billa) | 1,89 € | 1,98 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Mullermilch limited | €/kg | 1,80 € (Billa) | 1,89 € | 1,98 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Mullermilch protein čok.-banán | €/kg | 3,73 € (Billa) | 3,73 € | 3,73 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Mullermilch čokoláda | €/kg | 1,80 € (Billa) | 1,80 € | 1,80 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Mullermilch čokoláda | €/kg | 1,80 € (Billa) | 1,89 € | 1,98 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Mövenpick Ochutené jogurty | €/kg | 5,27 € (Kaufland) | 5,27 € | 5,27 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Müller jogurt Cremoso | €/kg | 3,99 € (Kaufland) | 3,99 € | 3,99 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Müller Müllermilch Mliečny nápoj | €/kg | 1,62 € (Kaufland) | 1,63 € | 1,98 € (Tesco) | n=3 | 12.12.2026 (Kaufland) |
@@ -443,6 +447,7 @@
 | Philadelphia Mäkký syr | €/kg | 13,98 € (Kaufland) | 13,98 € | 13,98 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Philadelphia natur | €/kg | 9,95 € (Billa) | 9,95 € | 9,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Philadelphia protein | €/kg | 14,23 € (Billa) | 14,23 € | 14,23 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| PILOS Syrové nite | €/kg | 9,90 € (Lidl) | 9,90 € | 9,90 € (Lidl) | málo dát (n=1) | 14.12.2026 (Lidl) |
 | Plesnivec 80gr | €/kg | 12,38 € (Billa) | 12,38 € | 12,38 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Pribináček | €/kg | 4,96 € (Tesco) | 5,48 € | 6,00 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Pribináček Kakao | €/kg | 5,52 € (Kaufland) | 5,52 € | 5,52 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
@@ -488,14 +493,14 @@
 | Rajo laktofree tvaroh jemný hrud. | €/kg | 6,61 € (Billa) | 6,61 € | 6,61 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Rajo Mňam Duo smotanový jogurt viac druhov | €/kg | 2,21 € (Tesco) | 2,21 € | 2,21 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
 | Rajo Ochutený tvaroh | €/kg | 3,56 € (Kaufland) | 3,56 € | 3,56 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Rajo smotana kyslá 14% | €/kg | 2,76 € (Billa) | 2,76 € | 2,76 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Rajo smotana kyslá 14% | €/kg | 2,76 € (Billa) | 2,96 € | 3,16 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Rajo smotana na varenie 10 % | €/l | 2,38 € (Tesco) | 3,68 € | 4,98 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Rajo smotana na šľahanie 33% | €/l | 4,76 € (Tesco) | 5,13 € | 5,50 € (Billa) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Rajo tvaroh jemný hrudkovitý | €/kg | 4,76 € (Billa) | 4,76 € | 4,76 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Rajo tvaroh ochutený citr. koláč | €/kg | 4,36 € (Billa) | 4,36 € | 4,36 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Rajo tvaroh ochutený hroz.-vanilka | €/kg | 4,36 € (Billa) | 4,36 € | 4,36 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Rajo tvaroh ochutený jabl.-škorica | €/kg | 4,36 € (Billa) | 4,36 € | 4,36 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Rajo tvaroh ochutený slivka-škor. | €/kg | 4,36 € (Billa) | 4,36 € | 4,36 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Rajo tvaroh ochutený citr. koláč | €/kg | 3,96 € (Billa) | 4,16 € | 4,36 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Rajo tvaroh ochutený hroz.-vanilka | €/kg | 3,96 € (Billa) | 4,16 € | 4,36 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Rajo tvaroh ochutený jabl.-škorica | €/kg | 3,96 € (Billa) | 4,16 € | 4,36 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Rajo tvaroh ochutený slivka-škor. | €/kg | 3,96 € (Billa) | 4,16 € | 4,36 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Rajo tvaroh odtučnený hrudkovitý | €/kg | 7,72 € (Billa) | 7,72 € | 7,72 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Rajo tvaroh tučný hrudkovitý | €/kg | 6,45 € (Tesco) | 7,20 € | 7,95 € (Billa) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Rajo Vegan krém | €/kg | 7,56 € (Tesco) | 8,76 € | 9,96 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
@@ -512,8 +517,8 @@
 | Tami Dráčik Tvarohovo smotanový krém | €/kg | 6,00 € (Kaufland) | 6,00 € | 6,00 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Tami encián nakladaný v oleji | €/kg | 9,82 € (Billa) | 9,82 € | 9,82 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Tami Kúsky tvarohu | €/kg | 11,00 € (Kaufland) | 11,00 € | 11,00 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Tami tatranské maslo 82% | €/kg | 6,20 € (Billa) | 6,20 € | 6,20 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Tami tatranské mlieko 3,6% čerstvé | €/l | 0,91 € (Billa) | 0,91 € | 0,91 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Tami tatranské maslo 82% | €/kg | 5,96 € (Billa) | 6,08 € | 6,20 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Tami tatranské mlieko 3,6% čerstvé | €/l | 0,91 € (Billa) | 1,15 € | 1,15 € (Billa) | n=3 | 14.12.2026 (Billa) |
 | Tasticka spenát-niva | €/kg | 6,94 € (Billa) | 6,94 € | 6,94 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Tatra salko karamel | €/kg | 6,52 € (Billa) | 6,52 € | 6,52 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Tek.salám.syr neúdený blok ca. | €/kg | 11,90 € (Billa) | 11,90 € | 11,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -544,7 +549,7 @@
 | Zvol.smot.jog.čučoriedka | €/kg | 2,41 € (Billa) | 2,41 € | 2,41 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Zvolenský Smotanový jogurt | €/kg | 2,75 € (Kaufland) | 2,75 € | 2,75 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 
-## Pečivo (55)
+## Pečivo (56)
 
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
@@ -565,6 +570,7 @@
 | Gazdovská žemľa so šunkou | €/ks | 0,79 € (Billa) | 0,79 € | 0,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Gusparo Tiramisu torta | €/kg | 5,78 € (Kaufland) | 5,78 € | 5,78 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Horal kváskový chlieb | €/kg | 3,68 € (Billa) | 3,68 € | 3,68 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Hot-dog | €/kg | 3,90 € (Lidl) | 3,90 € | 3,90 € (Lidl) | málo dát (n=1) | 14.12.2026 (Lidl) |
 | Hrebeň so slivkovým lekvárom | €/kg | 5,29 € (Billa) | 5,29 € | 5,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Hviezda | €/kg | 17,20 € (Kaufland) | 17,20 € | 17,20 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Kornbageta stredná125g( | €/kg | 2,52 € (Billa) | 2,52 € | 2,52 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -719,7 +725,7 @@
 | K-Gold Zelené olivy | €/kg | 9,45 € (Kaufland) | 9,45 € | 9,45 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | KGold. Džem | €/kg | 4,36 € (Kaufland) | 4,36 € | 4,36 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Kokosový olej | €/l | 5,99 € (Kaufland) | 5,99 € | 5,99 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Korunný cukor kryštálový | €/kg | 0,79 € (Billa) | 0,79 € | 0,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Korunný cukor kryštálový | €/kg | 0,79 € (Billa) | 0,82 € | 0,85 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Kubík cerálie | €/kg | 4,58 € (Kaufland) | 4,58 € | 4,58 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Leimer Pražené perličky do polievky | €/kg | 3,75 € (Kaufland) | 3,75 € | 3,75 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Liana Bakery mix bezgluténová múčna zmes na kysnuté koláče | €/kg | 4,99 € (Tesco) | 5,49 € | 5,99 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
@@ -924,7 +930,7 @@
 | Mogyi tekvicové semená praž.,lúp,soľ. | €/kg | 17,00 € (Billa) | 17,00 € | 17,00 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Mogyi tekvicové semienka praž.sol. | €/kg | 13,77 € (Billa) | 13,77 € | 13,77 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Mogyi študent mix | €/kg | 18,43 € (Billa) | 18,43 € | 18,43 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Mullermilch pistácie-kokos | €/kg | 1,80 € (Billa) | 1,80 € | 1,80 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Mullermilch pistácie-kokos | €/kg | 1,80 € (Billa) | 1,89 € | 1,98 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Namex Pepe Chrumky | €/kg | 4,30 € (Kaufland) | 4,30 € | 4,30 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Nestlé lion cerealie | €/kg | 7,31 € (Billa) | 7,31 € | 7,31 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Nice bites ananás | €/kg | 35,57 € (Billa) | 35,57 € | 35,57 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -943,9 +949,9 @@
 | Orion arabesky želė | €/kg | 19,94 € (Tesco) | 23,27 € | 26,61 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Orion horká poleva | €/kg | 12,11 € (Billa) | 12,11 € | 12,11 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Orion Lentilky Čokoládové dražé | €/kg | 13,55 € (Kaufland) | 13,55 € | 13,55 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Orion margot biela tyčinka | €/kg | 8,63 € (Billa) | 8,63 € | 8,63 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Orion margot biela tyčinka | €/kg | 8,63 € (Billa) | 9,26 € | 9,88 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Orion Margot salónky | €/kg | 16,74 € (Tesco) | 19,38 € | 22,03 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
-| Orion margot tyčinka | €/kg | 8,63 € (Billa) | 8,63 € | 8,63 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Orion margot tyčinka | €/kg | 8,63 € (Billa) | 9,26 € | 9,88 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Orion Modré z neba pralinky | €/kg | 20,62 € (Tesco) | 29,93 € | 39,24 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Orion Zlatá vianočná kolekcia | €/kg | 33,97 € (Tesco) | 39,83 € | 45,69 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Palette icc w2 tmava cokolada | €/ks | 2,79 € (Billa) | 2,79 € | 2,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1011,31 +1017,31 @@
 | Coca-cola zero zero | €/l | 0,93 € (Billa) | 0,93 € | 0,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Coca-cola čerešňa | €/l | 0,93 € (Billa) | 0,93 € | 0,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Crazy Wolf Energetický nápoj | €/l | 1,56 € (Kaufland) | 1,56 € | 1,56 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Dr.witt antiox gran.jabl.aca | €/l | 1,32 € (Billa) | 1,32 € | 1,32 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Dr.witt antiox gran.jabl.aca | €/l | 1,32 € (Billa) | 1,52 € | 1,72 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Drwitt balance citrón | €/l | 0,66 € (Billa) | 0,66 € | 0,66 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Drwitt balance grapefruit | €/l | 0,66 € (Billa) | 0,66 € | 0,66 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Drwitt balance mäta | €/l | 0,66 € (Billa) | 0,66 € | 0,66 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt pure hydro jemne perlivý | €/l | 0,79 € (Billa) | 0,79 € | 0,79 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt relax č.rýb.,br.,ibi. | €/l | 1,32 € (Billa) | 1,32 € | 1,32 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt vital anti-stress | €/l | 1,32 € (Billa) | 1,32 € | 1,32 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Drwitt pure hydro jemne perlivý | €/l | 0,79 € (Billa) | 0,85 € | 0,92 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Drwitt relax č.rýb.,br.,ibi. | €/l | 1,32 € (Billa) | 1,52 € | 1,72 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Drwitt vital anti-stress | €/l | 1,32 € (Billa) | 1,52 € | 1,72 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Drwitt vital brain boost | €/l | 1,72 € (Billa) | 1,72 € | 1,72 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt vital imuno | €/l | 1,32 € (Billa) | 1,32 € | 1,32 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt vital recover | €/l | 1,32 € (Billa) | 1,32 € | 1,32 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt vitamin water citrus | €/l | 1,62 € (Billa) | 1,62 € | 1,62 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt vitamin water liči-hruška | €/l | 1,62 € (Billa) | 1,62 € | 1,62 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Drwitt vitamin water mango-citrón | €/l | 1,62 € (Billa) | 1,62 € | 1,62 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Drwitt vital imuno | €/l | 1,32 € (Billa) | 1,52 € | 1,72 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Drwitt vital recover | €/l | 1,32 € (Billa) | 1,52 € | 1,72 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Drwitt vitamin water citrus | €/l | 1,62 € (Billa) | 1,71 € | 1,80 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Drwitt vitamin water liči-hruška | €/l | 1,62 € (Billa) | 1,71 € | 1,80 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Drwitt vitamin water mango-citrón | €/l | 1,62 € (Billa) | 1,71 € | 1,80 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Fanta exotic | €/l | 0,93 € (Billa) | 0,93 € | 0,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Fanta orange | €/l | 0,93 € (Billa) | 0,93 € | 0,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Fanta orange zero | €/l | 0,93 € (Billa) | 0,93 € | 0,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Fatra prírodná | €/l | 1,09 € (Billa) | 1,09 € | 1,09 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | FuzeTea Strawberry Aloe Vera zelený ľadový čaj | €/l | 1,32 € (Tesco) | 1,56 € | 1,79 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Happy Bubbles Detský nealko.nápoj | €/l | 2,65 € (Kaufland) | 2,65 € | 2,65 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Happy day happy ananás | €/l | 1,65 € (Billa) | 1,65 € | 1,65 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Happy day happy grep | €/l | 1,65 € (Billa) | 1,65 € | 1,65 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Happy day happy hruška | €/l | 1,65 € (Billa) | 1,65 € | 1,65 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Happy day happy jahoda | €/l | 1,65 € (Billa) | 1,65 € | 1,65 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Happy day happy multi red | €/l | 1,65 € (Billa) | 1,65 € | 1,65 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Happy day happy č.ríbezľa | €/l | 1,65 € (Billa) | 1,65 € | 1,65 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Happy day happy ananás | €/l | 1,65 € (Billa) | 1,67 € | 1,69 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Happy day happy grep | €/l | 1,65 € (Billa) | 1,67 € | 1,69 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Happy day happy hruška | €/l | 1,65 € (Billa) | 1,67 € | 1,69 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Happy day happy jahoda | €/l | 1,65 € (Billa) | 1,67 € | 1,69 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Happy day happy multi red | €/l | 1,65 € (Billa) | 1,67 € | 1,69 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Happy day happy č.ríbezľa | €/l | 1,65 € (Billa) | 1,67 € | 1,69 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Jojo cukríky smoothies | €/kg | 8,63 € (Billa) | 8,63 € | 8,63 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Jupí extra cierny caj s broskynou | €/l | 3,84 € (Billa) | 3,84 € | 3,84 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Jupí sirup extra bazový kvet | €/l | 3,84 € (Billa) | 3,84 € | 3,84 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1048,10 +1054,10 @@
 | K-Classic Šťava 100 % | €/l | 0,99 € (Kaufland) | 0,99 € | 0,99 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | K-Gold Šťava 100 % | €/l | 2,19 € (Kaufland) | 2,19 € | 2,19 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Kláštorná minerálna voda viac druhov | €/l | 0,36 € (Tesco) | 0,45 € | 0,54 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
-| Kofola nulka | €/l | 0,73 € (Billa) | 0,73 € | 0,73 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Kofola original | €/l | 0,73 € (Billa) | 0,73 € | 0,73 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Kofola vanilka | €/l | 0,73 € (Billa) | 0,73 € | 0,73 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Kofola-citrus | €/l | 0,73 € (Billa) | 0,73 € | 0,73 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Kofola nulka | €/l | 0,70 € (Billa) | 0,71 € | 0,73 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Kofola original | €/l | 0,70 € (Billa) | 0,71 € | 0,73 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Kofola vanilka | €/l | 0,70 € (Billa) | 0,71 € | 0,73 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Kofola-citrus | €/l | 0,70 € (Billa) | 0,71 € | 0,73 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Limonáda | €/l | 0,80 € (Kaufland) | 0,93 € | 1,05 € (Kaufland) | málo dát (n=2) | 12.12.2026 (Kaufland) |
 | Magnesia red granátové jablko | €/l | 0,83 € (Billa) | 0,83 € | 0,83 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Magnesia red jahoda | €/l | 0,83 € (Billa) | 0,83 € | 0,83 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1064,9 +1070,9 @@
 | OMG Bubble Tea viac druhov | €/l | 8,64 € (Tesco) | 9,96 € | 11,28 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Pepsi viac druhov | €/l | 0,99 € (Tesco) | 1,12 € | 1,26 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Peroni Nastro Azzuro Nealkoholické pivo | €/l | 2,70 € (Kaufland) | 2,70 € | 2,70 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Rajec | €/l | 0,19 € (Billa) | 0,19 € | 0,19 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Rajec | €/l | 0,19 € (Billa) | 0,19 € | 0,19 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Rajec 1.5 jemne sýtená pramenitá pet | €/l | 0,19 € (Billa) | 0,19 € | 0,19 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Rajec | €/l | 0,19 € (Billa) | 0,30 € | 0,33 € (Billa) | n=3 | 14.12.2026 (Billa) |
+| Rajec | €/l | 0,19 € (Billa) | 0,30 € | 0,33 € (Billa) | n=3 | 14.12.2026 (Billa) |
+| Rajec 1.5 jemne sýtená pramenitá pet | €/l | 0,19 € (Billa) | 0,30 € | 0,33 € (Billa) | n=3 | 14.12.2026 (Billa) |
 | Rauch Happy Day | €/l | 1,99 € (Kaufland) | 1,99 € | 1,99 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Red bull apricot edition | €/l | 5,16 € (Billa) | 5,16 € | 5,16 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Red bull ice edition | €/l | 5,16 € (Billa) | 5,16 € | 5,16 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1123,9 +1129,9 @@
 | Family maslo 82% | €/kg | 5,16 € (Tesco) | 6,54 € | 7,92 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Frapé Ovocný čaj | €/kg | 14,31 € (Kaufland) | 14,31 € | 14,31 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Granko banán | €/kg | 9,97 € (Billa) | 9,97 € | 9,97 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Granko exclusive | €/kg | 11,40 € (Billa) | 11,40 € | 11,40 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Granko natural | €/kg | 11,40 € (Billa) | 11,40 € | 11,40 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Granko originál kakao | €/kg | 8,87 € (Billa) | 8,87 € | 8,87 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Granko exclusive | €/kg | 9,97 € (Billa) | 10,69 € | 11,40 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Granko natural | €/kg | 9,97 € (Billa) | 10,69 € | 11,40 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Granko originál kakao | €/kg | 7,76 € (Billa) | 8,31 € | 8,87 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Granko proteen | €/kg | 21,18 € (Billa) | 21,18 € | 21,18 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | K-Classic Zrnková káva | €/kg | 15,98 € (Kaufland) | 15,98 € | 15,98 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | K-Gold Mletá káva | €/kg | 13,96 € (Kaufland) | 13,96 € | 13,96 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
@@ -1150,7 +1156,7 @@
 | Nescafé gold barista style | €/kg | 38,83 € (Billa) | 38,83 € | 38,83 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Nescafé gold crema | €/kg | 34,95 € (Billa) | 34,95 € | 34,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Nescafé Kávový nápoj | €/ks | 0,22 € (Kaufland) | 0,22 € | 0,22 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Orion granko originál | €/kg | 9,07 € (Billa) | 9,53 € | 9,98 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
+| Orion granko originál | €/kg | 8,71 € (Billa) | 8,90 € | 9,98 € (Billa) | n=4 | 14.12.2026 (Billa) |
 | Poprad.byl. caj kaseľ a priedusky | €/kg | 70,67 € (Billa) | 70,67 € | 70,67 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Poprad.čaj chrípka a nachladnutie | €/kg | 70,67 € (Billa) | 70,67 € | 70,67 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Poprad.čaj zázvor a nachladnutie | €/kg | 70,67 € (Billa) | 70,67 € | 70,67 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1172,7 +1178,7 @@
 | Teekanne čaj | €/kg | 64,50 € (Kaufland) | 64,50 € | 64,50 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Thymos Kakao | €/kg | 12,90 € (Kaufland) | 12,90 € | 12,90 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 
-## Alkoholické nápoje (171)
+## Alkoholické nápoje (174)
 
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
@@ -1207,6 +1213,7 @@
 | Budvar 10% svetlé pivo | €/l | 1,18 € (Billa) | 1,18 € | 1,18 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Budvar 10% svetlé pivo | €/l | 1,18 € (Billa) | 1,18 € | 1,18 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Budweiser Budvar Svetlé pivo | €/l | 1,18 € (Kaufland) | 1,18 € | 1,18 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
+| Captain Morgan Spiced Gold | €/l | 15,70 € (Lidl) | 15,70 € | 15,70 € (Lidl) | málo dát (n=2) | 14.12.2026 (Lidl) |
 | Ch. modra terroir caber. sauvignon | €/l | 4,92 € (Billa) | 4,92 € | 4,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Ch. modra terroir chardonnay | €/l | 4,92 € (Billa) | 4,92 € | 4,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Ch. modra terroir rulandské šedé | €/l | 4,92 € (Billa) | 4,92 € | 4,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1219,6 +1226,7 @@
 | Diplomatico Reserva Exclusiva 40 % | €/l | 35,70 € (Tesco) | 35,70 € | 35,70 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
 | Fernet stock citrus 27% | €/l | 15,70 € (Billa) | 15,70 € | 15,70 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Fernet stock original 35% | €/l | 15,70 € (Billa) | 15,70 € | 15,70 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Gambrinus | €/l | 0,87 € (Lidl) | 0,87 € | 0,87 € (Lidl) | málo dát (n=1) | 14.12.2026 (Lidl) |
 | Gambrinus 10° fľaša | €/l | 0,80 € (Tesco) | 1,15 € | 1,50 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Gordons london dry gin 37,5% | €/l | 18,56 € (Billa) | 18,56 € | 18,56 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Gordons mediterranean orange gin 37,5% | €/l | 18,56 € (Billa) | 18,56 € | 18,56 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1260,6 +1268,7 @@
 | Kensington gin 37,5 % viac druhov | €/l | 14,27 € (Tesco) | 16,41 € | 18,56 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Keprník 12° 6 x | €/l | 3,00 € (Tesco) | 3,50 € | 4,00 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Klasik Kopaničiarska Liehovina alk. | €/l | 11,58 € (Kaufland) | 11,58 € | 11,58 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
+| Kofola | €/l | 0,63 € (Lidl) | 0,63 € | 0,63 € (Lidl) | málo dát (n=1) | 14.12.2026 (Lidl) |
 | Koniferum borovička 37,5% | €/l | 9,99 € (Lidl) | 10,34 € | 10,70 € (Billa) | málo dát (n=2) | 12.12.2026 (Lidl) |
 | Koniferum borovička brusnica 37,5% | €/l | 10,70 € (Billa) | 10,70 € | 10,70 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Koniferum borovička limetka 37,5% | €/l | 10,70 € (Billa) | 10,70 € | 10,70 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1271,7 +1280,7 @@
 | Marsen borovicka originál 40% | €/l | 21,41 € (Billa) | 21,41 € | 21,41 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Marsen legenda rum 38% | €/l | 21,41 € (Billa) | 21,41 € | 21,41 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Marsen rum legenda reserva xo 40% | €/l | 35,70 € (Billa) | 35,70 € | 35,70 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Mc intyre s.whisky 3y 40% | €/l | 9,37 € (Billa) | 9,37 € | 9,37 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Mc intyre s.whisky 3y 40% | €/l | 9,37 € (Billa) | 12,13 € | 12,13 € (Billa) | n=3 | 14.12.2026 (Billa) |
 | Medovina mandľová | €/l | 14,98 € (Tesco) | 17,48 € | 19,98 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Moscato de Luxe viac druhov | €/l | 3,99 € (Tesco) | 3,99 € | 3,99 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
 | Movino zážitok movum biele | €/l | 3,99 € (Billa) | 3,99 € | 3,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1320,9 +1329,9 @@
 | Topolčianky bl svätovavrinecké | €/l | 2,49 € (Billa) | 2,49 € | 2,49 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Topolčianky bl veltlínske zelené | €/l | 2,49 € (Billa) | 2,49 € | 2,49 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Topolčianky tradičné ríbezľové víno | €/l | 3,49 € (Billa) | 3,49 € | 3,49 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Tri stromy hruškovica 42% | €/l | 22,84 € (Billa) | 22,84 € | 22,84 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Tri stromy marhuľovica 42% | €/l | 22,84 € (Billa) | 22,84 € | 22,84 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Tri stromy slivovica 42% | €/l | 22,84 € (Billa) | 22,84 € | 22,84 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Tri stromy hruškovica 42% | €/l | 21,41 € (Billa) | 22,12 € | 22,84 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Tri stromy marhuľovica 42% | €/l | 21,41 € (Billa) | 22,12 € | 22,84 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Tri stromy slivovica 42% | €/l | 21,41 € (Billa) | 22,12 € | 22,84 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Triumph Vodka alk. | €/l | 11,41 € (Kaufland) | 11,41 € | 11,41 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Tullamore Dew Írska whisky alk. | €/l | 19,99 € (Kaufland) | 19,99 € | 19,99 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 | Vaječný sen originál | €/l | 7,98 € (Tesco) | 9,58 € | 11,18 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
@@ -1358,7 +1367,7 @@
 | Hello ovocná desiata s marhuľami | €/kg | 3,90 € (Billa) | 3,90 € | 3,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Opavia Brumík vianočný autobus 2 x | €/kg | 17,97 € (Tesco) | 20,63 € | 23,30 € (Tesco) | málo dát (n=2) | 12.12.2026 (Tesco) |
 | Ovko Dojčenská výživa | €/kg | 2,89 € (Kaufland) | 2,89 € | 2,89 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
-| Rajec dojčenska voda | €/l | 0,19 € (Billa) | 0,19 € | 0,19 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Rajec dojčenska voda | €/l | 0,19 € (Billa) | 0,30 € | 0,33 € (Billa) | n=3 | 14.12.2026 (Billa) |
 | Sunar Complex | €/kg | 18,25 € (Tesco) | 18,25 € | 18,25 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
 | Sunar Mliečna kaša | €/kg | 13,76 € (Kaufland) | 13,76 € | 13,76 € (Kaufland) | málo dát (n=1) | 12.12.2026 (Kaufland) |
 
@@ -1367,16 +1376,16 @@
 | Produkt | Jednotka | 90d min. | 90d medián | 90d max. | Vzorka | Posledná akcia |
 |---|---|---:|---:|---:|---|---|
 | Ararat akhtamar 10yo 40% | €/l | 38,56 € (Billa) | 38,56 € | 38,56 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Biela perla zp intenzivne bielen. | €/l | 66,53 € (Billa) | 66,53 € | 66,53 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Biela perla zp intenzivne bielen. | €/l | 66,53 € (Billa) | 67,87 € | 69,20 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Biela perla zp junior | €/l | 51,80 € (Billa) | 51,80 € | 51,80 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Biela perla zp kurkuma q10 | €/l | 25,02 € (Billa) | 25,02 € | 25,02 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Biela perla zp kurkuma q10 | €/l | 25,02 € (Billa) | 46,53 € | 46,53 € (Billa) | n=3 | 14.12.2026 (Billa) |
 | Biela perla zp pre fajciarov | €/l | 66,53 € (Billa) | 66,53 € | 66,53 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Biela perla zp sensitive whitening | €/l | 33,90 € (Billa) | 33,90 € | 33,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Biela perla zp sensitive whitening | €/l | 33,90 € (Billa) | 46,53 € | 46,53 € (Billa) | n=3 | 14.12.2026 (Billa) |
 | Biela perla zp ultra care & white | €/l | 66,53 € (Billa) | 66,53 € | 66,53 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Biela perla zp white fresh moringa | €/l | 33,90 € (Billa) | 33,90 € | 33,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Biela perla zp zdrave dasna | €/l | 33,90 € (Billa) | 33,90 € | 33,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Biela perla zp white fresh moringa | €/l | 33,90 € (Billa) | 46,53 € | 46,53 € (Billa) | n=3 | 14.12.2026 (Billa) |
+| Biela perla zp zdrave dasna | €/l | 33,90 € (Billa) | 46,53 € | 46,53 € (Billa) | n=3 | 14.12.2026 (Billa) |
 | Billa debrecínska peč. 82% | €/kg | 16,60 € (Billa) | 16,60 € | 16,60 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Billa filety z aljašskej tresky | €/kg | 5,24 € (Billa) | 5,24 € | 5,24 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Billa filety z aljašskej tresky | €/kg | 5,24 € (Billa) | 6,08 € | 6,93 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Billa ready salát de luxe | €/kg | 5,45 € (Billa) | 5,45 € | 5,45 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Billa ready salát sezónny | €/kg | 6,06 € (Billa) | 6,06 € | 6,06 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Billa ready toscana mix | €/kg | 8,39 € (Billa) | 8,39 € | 8,39 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1384,7 +1393,7 @@
 | br. mäsité kosti pult/bal.pult | €/kg | 2,40 € (Billa) | 2,40 € | 2,40 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | br.krkovič. bk svk pult/bal.pult | €/kg | 6,25 € (Billa) | 6,25 € | 6,25 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Brav. bok bez kosti na pecenie ca. | €/kg | 6,77 € (Billa) | 6,77 € | 6,77 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Brav.bok bez kosti s ko. | €/kg | 4,59 € (Billa) | 4,59 € | 4,59 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Brav.bok bez kosti s ko. | €/kg | 4,59 € (Billa) | 4,74 € | 4,89 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | brav.panenka bal.pult ca. | €/kg | 5,99 € (Billa) | 5,99 € | 5,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cafissimo caffé crema fine aroma | €/kg | 36,16 € (Billa) | 36,16 € | 36,16 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cafissimo caffé crema rich aroma | €/kg | 34,20 € (Billa) | 34,20 € | 34,20 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1393,7 +1402,7 @@
 | Ch. modra terroir rul.modré rosé | €/l | 4,92 € (Billa) | 4,92 € | 4,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Chateau modra terroir devín | €/l | 4,92 € (Billa) | 4,92 € | 4,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Chateau modra terroir pálava | €/l | 4,92 € (Billa) | 4,92 € | 4,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Clever kuch.utierky 2x50 2-vrstvove | €/ks | 0,50 € (Billa) | 0,50 € | 0,50 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Clever kuch.utierky 2x50 2-vrstvove | €/ks | 0,33 € (Billa) | 0,42 € | 0,50 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Coca- cola holiday creamy vanilla | €/l | 0,93 € (Billa) | 0,93 € | 0,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Contello secco bianco | €/l | 3,95 € (Billa) | 3,95 € | 3,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Contello secco rosato | €/l | 3,95 € (Billa) | 3,95 € | 3,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1402,7 +1411,7 @@
 | Cs kurac.žalúdky ca. | €/kg | 3,69 € (Billa) | 3,69 € | 3,69 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs mletý mäsový prípr. bravc. | €/kg | 6,58 € (Billa) | 6,58 € | 6,58 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Cs mletý mäsový prípr. mix | €/kg | 7,98 € (Billa) | 7,98 € | 7,98 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Dr. witt elements collagen | €/l | 1,32 € (Billa) | 1,32 € | 1,32 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Dr. witt elements collagen | €/l | 1,32 € (Billa) | 1,52 € | 1,72 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Dr.oetker mak mletý 100% | €/kg | 9,95 € (Billa) | 9,95 € | 9,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Dr.oetker maková náplň | €/kg | 7,96 € (Billa) | 7,96 € | 7,96 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Dr.oetker zlatý klas prém.s pr.vanil. | €/kg | 14,75 € (Billa) | 14,75 € | 14,75 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1418,12 +1427,12 @@
 | Grapefruit červený voľný | €/kg | 1,59 € (Billa) | 1,59 € | 1,59 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | H&s | €/l | 14,48 € (Billa) | 14,48 € | 14,48 € (Billa) | málo dát (n=2) | 12.12.2026 (Billa) |
 | Hennessy vs 40% | €/l | 51,40 € (Billa) | 51,40 € | 51,40 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Hermín krájaný | €/kg | 15,90 € (Billa) | 15,90 € | 15,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Hermín krájaný | €/kg | 15,90 € (Billa) | 16,90 € | 17,90 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Johnnie walker red soul 40% | €/l | 19,99 € (Billa) | 19,99 € | 19,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Karotka praná voľná | €/kg | 0,85 € (Billa) | 0,85 € | 0,85 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | klobásy na gril pult | €/kg | 5,09 € (Billa) | 5,09 € | 5,09 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Kostelecký křemešník | €/kg | 15,90 € (Billa) | 15,90 € | 15,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Kostelecký uherák | €/kg | 15,90 € (Billa) | 15,90 € | 15,90 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Kostelecký křemešník | €/kg | 15,90 € (Billa) | 16,90 € | 17,90 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Kostelecký uherák | €/kg | 15,90 € (Billa) | 16,90 € | 17,90 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Kvety bvf kalanchoe 12cm | €/ks | 1,95 € (Billa) | 1,95 € | 1,95 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Kvety bvf orchidea 1vyhon 12cm | €/ks | 6,29 € (Billa) | 6,29 € | 6,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Kvety orchidea jednokmenná12 | €/ks | 6,29 € (Billa) | 6,29 € | 6,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1437,8 +1446,8 @@
 | Lacalut aktiv ochrana das. zp | €/l | 57,20 € (Billa) | 57,20 € | 57,20 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Lacalut aktiv ochrana dasien a biel. | €/l | 57,20 € (Billa) | 57,20 € | 57,20 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Lacalut aktiv zp duopack 2x75 ml | €/l | 43,93 € (Billa) | 43,93 € | 43,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Leerdammer caractére plátky | €/kg | 15,92 € (Billa) | 15,92 € | 15,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Leerdammer delacréme plátky | €/kg | 15,92 € (Billa) | 15,92 € | 15,92 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Leerdammer caractére plátky | €/kg | 15,92 € (Billa) | 17,12 € | 18,32 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
+| Leerdammer delacréme plátky | €/kg | 15,92 € (Billa) | 17,12 € | 18,32 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Leerdammer originál srdce | €/kg | 13,61 € (Billa) | 13,61 € | 13,61 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Leon tuzemsky um 35% | €/l | 9,98 € (Billa) | 9,98 € | 9,98 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Leon v-35 35% | €/l | 10,98 € (Billa) | 10,98 € | 10,98 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1457,7 +1466,7 @@
 | Mullermilch protein zero mix | €/kg | 3,73 € (Billa) | 3,73 € | 3,73 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Mv.brav.klob.na úden. al. pecenie ca. | €/kg | 5,09 € (Billa) | 5,09 € | 5,09 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Mv.bravc. nozicky oa ca5 | €/kg | 2,27 € (Billa) | 2,27 € | 2,27 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
-| Mv.polievková zmes oa ca. | €/kg | 5,49 € (Billa) | 5,49 € | 5,49 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Mv.polievková zmes oa ca. | €/kg | 5,49 € (Billa) | 5,74 € | 5,99 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Mv.zabíjačkový balíček ca. | €/kg | 4,20 € (Billa) | 4,20 € | 4,20 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Natural kaiserka s peč.sek.so syrom | €/kg | 15,27 € (Billa) | 15,27 € | 15,27 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Nestlé cheerios cerealie | €/kg | 7,31 € (Billa) | 7,31 € | 7,31 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
@@ -1505,7 +1514,7 @@
 | Tesco Finest darčekový kôš | €/ks | 49,90 € (Tesco) | 49,90 € | 49,90 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
 | Tesco medové pláty | €/kg | 7,46 € (Tesco) | 7,46 € | 7,46 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
 | Tesco vianočné perníčky na zdobenie | €/kg | 11,18 € (Tesco) | 11,18 € | 11,18 € (Tesco) | málo dát (n=1) | 12.12.2026 (Tesco) |
-| Tri stromy višňovica 42% | €/l | 22,84 € (Billa) | 22,84 € | 22,84 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
+| Tri stromy višňovica 42% | €/l | 21,41 € (Billa) | 22,12 € | 22,84 € (Billa) | málo dát (n=2) | 14.12.2026 (Billa) |
 | Twistky pecené karam.cib. | €/kg | 6,93 € (Billa) | 6,93 € | 6,93 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Vitis galéria svätovavrinecke | €/l | 3,99 € (Billa) | 3,99 € | 3,99 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |
 | Vivess misa na miešanie | €/ks | 5,29 € (Billa) | 5,29 € | 5,29 € (Billa) | málo dát (n=1) | 12.12.2026 (Billa) |

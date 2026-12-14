@@ -1,6 +1,6 @@
 # Kaufland Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-13 00:15 CET
+- **Posledná aktualizácia:** 2026-12-14 23:13 CET
 - **Počet položiek:** 274
 - **Zdroj:** [zlacnene.sk (prísny filter predajcu: Kaufland)](https://www.zlacnene.sk/akciovy-tovar/kaufland/sk-potraviny/)
 - **Cenová história:** [90-dňové benchmarky jednotkových cien](./benchmarks.md)
