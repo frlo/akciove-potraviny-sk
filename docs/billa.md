@@ -1,14 +1,14 @@
 # Billa Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-17 12:31 CET
-- **Počet položiek:** 1174
+- **Posledná aktualizácia:** 2026-12-21 13:48 CET
+- **Počet položiek:** 1161
 - **Zdroj:** [billa.sk oficiálne API (KW 51/2026)](https://www.billa.sk/produkty/leaflet-99000000)
 - **Aktuálny leták:** [BILLA leták KW 51/2026 (16.12.2026 – 22.12.2026)](https://view.publitas.com/64070/3607620/pdfs/6b23ac01-8f4c-4e9f-b9d3-c172c256e723.pdf)
 - **Cenová história:** [90-dňové benchmarky jednotkových cien](./benchmarks.md)
 - **Poznámka:** Vyfiltrované nepotravinové položky (drogéria, krmivá a pod.): 330.
-- **Poznámka:** Položky bez akcie preskočené: 3.
+- **Poznámka:** Položky bez akcie preskočené: 0.
 
-## Ovocie a zelenina (56)
+## Ovocie a zelenina (55)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -16,7 +16,7 @@
 | Ananás krájaný polovica | 1 ks | 1,29 € (pôv. 2,29 €) | 1,29 €/ks | -43 % | 16.12.2026 – 22.12.2026 | – | min 1,29 / med 1,29 (n=2) |
 | Ananás kus | 1 ks | 1,99 € (pôv. 3,99 €) | 1,99 €/ks | -50 % | 16.12.2026 – 22.12.2026 | – | min 1,69 / med 1,99 (n=5) |
 | Avokádo kus | 1 ks | 0,99 € (pôv. 1,99 €) | 0,99 €/ks | -50 % | 16.12.2026 – 22.12.2026 | – | min 0,99 / med 0,99 (n=2) |
-| Banány voľné bonvia | 1 kg | 0,79 € (pôv. 1,59 €) | 0,79 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | min 0,69 / med 0,89 (n=4) |
+| Banány voľné bonvia | 1 kg | 0,79 € (pôv. 1,59 €) | 0,79 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | min 0,69 / med 0,89 (n=6) |
 | Casali nikolo banán.v čok.tyč.110 g | 110 g | 3,69 € (pôv. 4,99 €) | 33,55 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Clever cibuľa 1 kg | 1 kg | 0,65 € | 0,65 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Clever citróny 500 g | 500 g | 0,99 € | 1,98 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -30,7 +30,6 @@
 | Hamé hrášok s mrkvou v slan.nal 330 g | 165 g | 1,19 € (pôv. 1,79 €) | 7,21 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Heinz kukurica sladká 400 g | 220 g | 1,19 € (pôv. 1,49 €) | 5,41 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Jablká cervené voľné | 1 kg | 0,79 € (pôv. 1,29 €) | 0,79 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Jahody 250 g | 250 g | 2,49 € (pôv. 4,99 €) | 9,96 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kapustový šal.červ. coleslaw 300 g | 300 g | 1,29 € (pôv. 1,69 €) | 4,30 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kapustový šalát coleslaw 300 g | 300 g | 1,29 € (pôv. 1,69 €) | 4,30 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kiwi kus | 1 ks | 0,35 € (pôv. 0,59 €) | 0,35 €/ks | -40 % | 16.12.2026 – 22.12.2026 | – | min 0,29 / med 0,32 (n=4) |
@@ -69,82 +68,73 @@
 | Zvol.jog. grécky typ broskyňa 2% 125 g | 125 g | 0,69 € (pôv. 0,89 €) | 5,52 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Čučoriedky 125 g bon via | 125 g | 1,99 € (pôv. 2,69 €) | 15,92 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 14,30 / med 15,11 (n=6) |
 
-## Mäso a hydina (99)
+## Mäso a hydina (90)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
 | (ku) mleté maso z brav.karé bal.pult | 1 kg | 3,29 € (pôv. 6,19 €) | 3,29 €/kg | -46 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
 | (ku) mleté mäso hov. na guláš rozr.pult | 1 kg | 11,90 € (pôv. 14,00 €) | 11,90 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (ku) mleté mäso z brav. karé roz.pulty | 1 kg | 3,29 € (pôv. 5,69 €) | 3,29 €/kg | -42 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
-| (ku) mleté mäso z brav. krkov.rozr.pult | 1 kg | 4,19 € (pôv. 5,99 €) | 4,19 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (ku) mleté mäso z brav. panenky roz.pup. | 1 kg | 5,99 € (pôv. 8,99 €) | 5,99 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 5,99 (n=2) |
 | (ku) mleté mäso z brav. stehna bal.pult | 1 kg | 2,99 € (pôv. 6,49 €) | 2,99 €/kg | -53 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (ku) mleté mäso z brav. stehna rozr.pult | 1 kg | 2,99 € (pôv. 6,49 €) | 2,99 €/kg | -53 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (ku) mleté mäso z brav.panenky bal.pult | 1 kg | 5,99 € (pôv. 8,99 €) | 5,99 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 5,99 (n=2) |
-| (ku) mleté mäso z brav.pleca bal.pult | 1 kg | 5,59 € | 5,59 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| (ku) mleté mäso z brav.pleca rozr.pult | 1 kg | 5,59 € | 5,59 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| (ku)mleté mäso z brav.krkovičky bal.pult | 1 kg | 4,19 € (pôv. 5,99 €) | 4,19 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (ku) mleté mäso z brav.pleca bal.pult | 1 kg | 2,99 € (pôv. 5,59 €) | 2,99 €/kg | -46 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 4,29 (n=2) |
+| (ku) mleté mäso z brav.pleca rozr.pult | 1 kg | 2,99 € (pôv. 5,59 €) | 2,99 €/kg | -46 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 4,29 (n=2) |
 | (p) br.karé bk bal.pult | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
-| (p) brav. krkovička bk vcelku pult vr | 1 kg | 4,19 € (pôv. 5,79 €) | 4,19 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| (p) brav.krkovička bk bal.pult ca.10 kg | 1 kg | 4,19 € (pôv. 5,79 €) | 4,19 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| (p) brav.plece bal.pult ca.5,6 kg | 1 kg | 4,69 € | 4,69 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (p) brav.plece bal.pult ca.5,6 kg | 1 kg | 2,99 € (pôv. 4,69 €) | 2,99 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,84 (n=2) |
 | (p) brav.stehno bal.pult ca.5,6 kg | 1 kg | 2,99 € (pôv. 5,49 €) | 2,99 €/kg | -45 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (p) bravč. karé bez kosti vcelku pult | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
 | (p) bravč. karé bk vcelku pult vr | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
-| (p) bravč. plece bk v celku pult vr | 1 kg | 5,39 € | 5,39 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 4,69 / med 5,04 (n=2) |
-| (p) bravč. plece bk v celku pult. | 1 kg | 4,69 € | 4,69 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 4,69 / med 5,04 (n=2) |
+| (p) bravč. plece bk v celku pult vr | 1 kg | 2,99 € (pôv. 5,39 €) | 2,99 €/kg | -44 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 4,69 (n=3) |
+| (p) bravč. plece bk v celku pult. | 1 kg | 2,99 € (pôv. 4,69 €) | 2,99 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 4,69 (n=3) |
 | (p) bravč.stehno bk vcelku pult | 1 kg | 2,99 € (pôv. 5,49 €) | 2,99 €/kg | -45 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (p) bravč.stehno bk vcelku pult vr | 1 kg | 2,99 € (pôv. 5,49 €) | 2,99 €/kg | -45 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
-| (p) bravčová krkovička bk vcelku pult | 1 kg | 4,19 € (pôv. 5,79 €) | 4,19 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (p) bravčová panenka pult | 1 kg | 5,99 € (pôv. 8,89 €) | 5,99 €/kg | -32 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 6,19 (n=4) |
 | (p) bravčová panenka pult vr | 1 kg | 5,99 € (pôv. 8,89 €) | 5,99 €/kg | -32 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 6,19 (n=4) |
 | (p) hovädzie na guláš pult | 1 kg | 11,90 € (pôv. 14,00 €) | 11,90 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (p) hovädzie na guláš pult vr | 1 kg | 11,90 € (pôv. 13,99 €) | 11,90 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| (r) balíček mix | 1 kg | 4,99 € | 4,99 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (r) balíček mix | 1 kg | 3,99 € (pôv. 4,99 €) | 3,99 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 3,99 / med 4,49 (n=2) |
 | (r) bravčová panenka (73) | 1 kg | 5,99 € (pôv. 8,89 €) | 5,99 €/kg | -32 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 5,99 (n=2) |
-| (r) bravčový balíček | 1 kg | 4,59 € | 4,59 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| (r) bravčový guláš z pleca | 1 kg | 4,69 € | 4,69 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (r) bravčový balíček | 1 kg | 3,39 € (pôv. 4,59 €) | 3,39 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 3,39 / med 3,99 (n=2) |
+| (r) bravčový guláš z pleca | 1 kg | 2,99 € (pôv. 4,69 €) | 2,99 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,84 (n=2) |
 | (r) bravčový guláš zo stehna | 1 kg | 2,99 € (pôv. 6,29 €) | 2,99 €/kg | -52 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (r) mb bravč. karé bk plátky | 1 kg | 4,09 € (pôv. 6,19 €) | 4,09 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | min 3,79 / med 3,94 (n=2) |
-| (r) mb bravč. plece bk v celku | 1 kg | 4,89 € | 4,89 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (r) mb bravč. plece bk v celku | 1 kg | 3,19 € (pôv. 4,89 €) | 3,19 €/kg | -34 % | 16.12.2026 – 22.12.2026 | – | min 3,19 / med 4,04 (n=2) |
 | (r) mb bravč.stehno vcelku bk (70) | 1 kg | 3,19 € (pôv. 5,69 €) | 3,19 €/kg | -43 % | 16.12.2026 – 22.12.2026 | – | min 3,19 / med 3,19 (n=3) |
 | (r) mb hov.na guláš kocky | 1 kg | 11,90 € (pôv. 14,00 €) | 11,90 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| (r) vb br.krkovička bk plátky | 1 kg | 4,59 € (pôv. 6,19 €) | 4,59 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (r) vb br.rezne zo stehna (11) | 1 kg | 3,49 € (pôv. 5,99 €) | 3,49 €/kg | -41 % | 16.12.2026 – 22.12.2026 | – | min 3,49 / med 3,49 (n=3) |
 | (r) vb bravč. karé bk plátky | 1 kg | 3,79 € (pôv. 6,19 €) | 3,79 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | min 3,49 / med 3,64 (n=2) |
-| (r) vb bravč. plece bk v celku | 1 kg | 4,69 € | 4,69 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (r) vb bravč. plece bk v celku | 1 kg | 2,99 € (pôv. 4,69 €) | 2,99 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,84 (n=2) |
 | (r) vb bravč. stehno bk vcelku (166) | 1 kg | 2,99 € (pôv. 5,49 €) | 2,99 €/kg | -45 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (r) vb bravč.karé bk v celku | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
-| (r) vb bravčová krkovička bk vcelku | 1 kg | 4,19 € (pôv. 5,79 €) | 4,19 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (r) vb hovädzie na guláš | 1 kg | 11,90 € (pôv. 14,00 €) | 11,90 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (vr) bravč. karé bk minutový steak | 1 kg | 3,79 € (pôv. 6,19 €) | 3,79 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | min 3,49 / med 3,64 (n=2) |
 | (vr) bravčová panenka (73) | 1 kg | 5,99 € (pôv. 8,89 €) | 5,99 €/kg | -32 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 6,19 (n=4) |
-| (vr) bravčový guláš z pleca | 1 kg | 5,69 € | 5,69 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (vr) bravčový guláš z pleca | 1 kg | 2,99 € (pôv. 5,69 €) | 2,99 €/kg | -47 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 4,34 (n=2) |
 | (vr) bravčový guláš zo stehna | 1 kg | 2,99 € (pôv. 6,29 €) | 2,99 €/kg | -52 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (vr) kuracie rezne chladené | 1 kg | 4,89 € (pôv. 7,29 €) | 4,89 €/kg | -32 % | 16.12.2026 – 22.12.2026 | – | min 4,79 / med 4,89 (n=3) |
 | (vr) kuracie stehná celé | 1 kg | 3,19 € (pôv. 3,89 €) | 3,19 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | min 3,19 / med 3,19 (n=2) |
-| (vr) mb bravč. plece bk v celku | 1 kg | 6,09 € | 6,09 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (vr) mb bravč. plece bk v celku | 1 kg | 3,19 € (pôv. 6,09 €) | 3,19 €/kg | -47 % | 16.12.2026 – 22.12.2026 | – | min 3,19 / med 4,64 (n=2) |
 | (vr) mb bravč.stehno vcelku bk (70) | 1 kg | 3,19 € (pôv. 5,69 €) | 3,19 €/kg | -43 % | 16.12.2026 – 22.12.2026 | – | min 3,19 / med 3,19 (n=3) |
 | (vr) mb hov.na guláš kocky | 1 kg | 11,90 € (pôv. 13,99 €) | 11,90 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (vr) vb br.rezne zo stehna (11) | 1 kg | 3,49 € (pôv. 5,99 €) | 3,49 €/kg | -41 % | 16.12.2026 – 22.12.2026 | – | min 3,49 / med 3,49 (n=3) |
-| (vr) vb bravč. plece bk v celku | 1 kg | 5,39 € | 5,39 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| (vr) vb bravč. plece bk v celku | 1 kg | 2,99 € (pôv. 5,39 €) | 2,99 €/kg | -44 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 4,19 (n=2) |
 | (vr) vb bravč. stehno bk vcelku (166) | 1 kg | 2,99 € (pôv. 5,49 €) | 2,99 €/kg | -45 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | (vr) vb bravč.karé bk v celku | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
-| (vr) vb bravčová krkovička bk vcelku | 1 kg | 4,19 € (pôv. 5,79 €) | 4,19 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | (vr) vb hovädzie na guláš | 1 kg | 11,90 € (pôv. 13,99 €) | 11,90 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Akcia brav.karé bez kosti ca.9 kg | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,14 (n=2) |
-| Akcia brav.plece bez kosti ca.9 kg | 1 kg | 4,69 € | 4,69 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Akcia brav.plece bez kosti ca.9 kg | 1 kg | 2,99 € (pôv. 4,69 €) | 2,99 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,84 (n=2) |
 | Akcia bravcové stehno ca.9 kg | 1 kg | 2,99 € (pôv. 5,49 €) | 2,99 €/kg | -45 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | Akcia bravčová panenka ca 5.2 kg | 1 kg | 5,99 € (pôv. 8,89 €) | 5,99 €/kg | -32 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 5,99 (n=2) |
 | Baby morka bez drobkov ca.12 kg | 1 kg | 5,99 € (pôv. 6,99 €) | 5,99 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Be kuracie stripsy 200 g blasko | 200 g | 2,95 € (pôv. 3,49 €) | 14,75 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Be pecené kuracie prsia 210 g blasko | 210 g | 3,39 € (pôv. 3,99 €) | 16,14 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Br bravčový rezeň vysmážaný 120 g blasko | 120 g | 1,65 € (pôv. 1,95 €) | 13,75 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Bravčová krkovička bez kosti 363 pult | 1 kg | 4,19 € (pôv. 5,79 €) | 4,19 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | min 3,99 / med 4,34 (n=4) |
 | Bravčová panenka 363 pult | 1 kg | 5,99 € (pôv. 8,89 €) | 5,99 €/kg | -32 % | 16.12.2026 – 22.12.2026 | – | min 5,99 / med 6,19 (n=4) |
-| Bravčové karé bez kosti 363 pult | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,69 / med 2,99 (n=8) |
-| Bravčové mäso vo vlast. šťave 420 g gašpa | 420 g | 5,59 € | 13,31 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Bravčové plece bez kosti 363 pult | 1 kg | 4,69 € | 4,69 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 3,99 / med 4,34 (n=2) |
+| Bravčové karé bez kosti 363 pult | 1 kg | 3,29 € (pôv. 5,49 €) | 3,29 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 2,69 / med 2,99 (n=10) |
+| Bravčové mäso vo vlast. šťave 420 g gašpa | 420 g | 4,49 € (pôv. 5,59 €) | 10,69 €/kg | -19 % | 16.12.2026 – 22.12.2026 | – | min 10,69 / med 12,00 (n=2) |
+| Bravčové plece bez kosti 363 pult | 1 kg | 2,99 € (pôv. 4,69 €) | 2,99 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 3,99 (n=3) |
 | Bravčové stehno bez kosti 363 pult | 1 kg | 2,99 € (pôv. 5,49 €) | 2,99 €/kg | -45 % | 16.12.2026 – 22.12.2026 | – | min 2,99 / med 2,99 (n=3) |
 | Chute slovenska bravčová masť 500 g jav | 500 g | 1,89 € (pôv. 2,29 €) | 3,78 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Domasko kur.stehno bkk ca.6.4 kg | 1 kg | 4,99 € (pôv. 6,89 €) | 4,99 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -170,36 +160,34 @@
 | Pecený bravcový bôcik | 1 kg | 16,90 € (pôv. 19,50 €) | 16,90 €/kg | -13 % | 16.12.2026 – 22.12.2026 | – | min 16,90 / med 16,90 (n=2) |
 | Pecený bravcový bôcik 71/176006 bal. | 1 kg | 16,90 € (pôv. 19,50 €) | 16,90 €/kg | -13 % | 16.12.2026 – 22.12.2026 | – | min 16,90 / med 16,90 (n=2) |
 | Pringles chips flame grilled steak 165 g | 165 g | 1,99 € (pôv. 3,89 €) | 12,06 €/kg | -48 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Úd.br.krkovička ca.9,6 kg 75% mecom | 1 kg | 6,99 € | 6,99 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 4,99 / med 5,99 (n=2) |
-| Údená lahôdka z karé ca.5,6 kg tauris | 1 kg | 6,99 € | 6,99 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 4,99 / med 5,99 (n=2) |
+| Úd.br.krkovička ca.9,6 kg 75% mecom | 1 kg | 4,30 € (pôv. 6,99 €) | 4,30 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | min 4,30 / med 4,99 (n=3) |
+| Údená lahôdka z karé ca.5,6 kg tauris | 1 kg | 4,30 € (pôv. 6,99 €) | 4,30 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | min 4,30 / med 4,99 (n=3) |
 
-## Údeniny a lahôdky (75)
+## Údeniny a lahôdky (73)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
-| Anglická slanina 250 g leco | 250 g | 4,59 € | 18,36 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 13,96 / med 16,16 (n=2) |
+| Anglická slanina 250 g leco | 250 g | 3,49 € (pôv. 4,59 €) | 13,96 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | min 13,96 / med 13,96 (n=3) |
 | Bageta 220 g la lorraine | 220 g | 0,49 € (pôv. 0,65 €) | 2,23 €/kg | -24 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Be chilli debrecinska bageta 230 g -pb | 230 g | 2,79 € (pôv. 3,29 €) | 12,13 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Be šunková bageta 220 g pierre baguette | 220 g | 2,79 € (pôv. 3,29 €) | 12,68 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Billa extra jemná saláma 100 g | 100 g | 1,39 € (pôv. 1,89 €) | 13,90 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Billa schwarzwaldská sunka 100 g | 100 g | 1,29 € (pôv. 1,75 €) | 12,90 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 12,90 / med 12,90 (n=2) |
 | Bio wellness šunka 100 g berger | 100 g | 2,59 € (pôv. 2,95 €) | 25,90 €/kg | -12 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Bratislavská klobása ca.300 g hôrka | 1 kg | 13,90 € | 13,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Bratislavská klobása ca.300 g hôrka | 1 kg | 11,90 € (pôv. 13,90 €) | 11,90 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 12,90 (n=2) |
 | Bánovecké syr korbáče neúdené 80 g | 80 g | 1,99 € (pôv. 2,49 €) | 24,88 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Bánovecké syrové korbáče údené 80 g | 80 g | 1,99 € (pôv. 2,49 €) | 24,88 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Cabajská klobása 80 g agro food | 80 g | 2,19 € | 27,38 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 13,90 / med 20,64 (n=2) |
+| Cabajská klobása 80 g agro food | 80 g | 1,69 € (pôv. 2,19 €) | 21,13 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | min 13,90 / med 21,13 (n=3) |
 | Cesnaková bageta 165 g la lorraine | 165 g | 0,69 € (pôv. 0,92 €) | 4,18 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Cesnakový bok 250 g le&co | 250 g | 3,49 € | 13,96 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 11,96 / med 12,96 (n=2) |
-| Chopok saláma ca.900 g mecom | 1 kg | 12,90 € | 12,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 10,90 / med 11,90 (n=2) |
+| Cesnakový bok 250 g le&co | 250 g | 2,99 € (pôv. 3,49 €) | 11,96 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | min 11,96 / med 11,96 (n=3) |
+| Chopok saláma ca.900 g mecom | 1 kg | 10,90 € (pôv. 12,90 €) | 10,90 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | min 10,90 / med 10,90 (n=3) |
 | Chute sl.nátierka s bryndzou 140 g | 140 g | 1,99 € (pôv. 2,49 €) | 14,21 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Cisárska šunka ca 2,5 kg mecom | 1 kg | 9,90 € (pôv. 12,90 €) | 9,90 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Detské párky bez e ca.700 g hôrka | 1 kg | 12,90 € | 12,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 11,40 (n=2) |
+| Detské párky bez e ca.700 g hôrka | 1 kg | 9,90 € (pôv. 12,90 €) | 9,90 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 9,90 (n=3) |
 | Diabolský šalát 140 g | 140 g | 0,79 € (pôv. 0,99 €) | 5,64 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 5,64 / med 6,12 (n=2) |
-| Flamengo saláma ca 1 kg | 1 kg | 16,90 € | 16,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Flamengo saláma ca 1 kg | 1 kg | 13,90 € (pôv. 16,90 €) | 13,90 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | min 13,90 / med 15,40 (n=2) |
 | Gazdovské zemiak. lupienky slanina70g | 70 g | 1,19 € (pôv. 1,69 €) | 17,00 €/kg | -29 % | 16.12.2026 – 22.12.2026 | – | min 17,00 / med 17,00 (n=2) |
-| Gašparky 230 g r.gašparík | 230 g | 2,39 € (pôv. 3,39 €) | 10,39 €/kg | -29 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Gašparky so syrom 250 g r.gašparík | 250 g | 2,89 € (pôv. 3,49 €) | 11,56 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Gurman sunka 100 g | 100 g | 1,99 € | 19,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 17,90 (n=2) |
+| Gurman sunka 100 g | 100 g | 1,59 € (pôv. 1,99 €) | 15,90 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 15,90 (n=3) |
 | Hamé bôčiková nátierka al 75 g | 75 g | 0,49 € (pôv. 0,99 €) | 6,53 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Hamé jemná hyd.paštéta 75 g | 75 g | 0,49 € (pôv. 0,99 €) | 6,53 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Hamé májka al 75 g | 75 g | 0,49 € (pôv. 0,99 €) | 6,53 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | min 6,53 / med 7,29 (n=3) |
@@ -208,50 +196,50 @@
 | Hamé pálivý krém 75 g | 75 g | 0,49 € (pôv. 1,09 €) | 6,53 €/kg | -55 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Hamé svačinka al 75 g | 75 g | 0,49 € (pôv. 0,99 €) | 6,53 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | min 6,53 / med 7,29 (n=3) |
 | Hamé škvarková nátierka75g | 75 g | 0,49 € (pôv. 0,99 €) | 6,53 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Hovädzia klobása ca 2 kg | 1 kg | 22,90 € | 22,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Inovecká saláma ca 1,6 kg | 1 kg | 10,90 € | 10,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Jemná saláma 150 g berger | 150 g | 1,99 € (pôv. 2,59 €) | 13,27 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | min 7,98 / med 10,90 (n=3) |
-| Jemná saláma 500 g berger | 500 g | 3,99 € (pôv. 4,49 €) | 7,98 €/kg | -11 % | 16.12.2026 – 22.12.2026 | – | min 7,98 / med 10,90 (n=3) |
-| Jemná saláma ca.3 kg berger | 1 kg | 10,90 € | 10,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 7,98 / med 10,90 (n=3) |
+| Hovädzia klobása ca 2 kg | 1 kg | 18,90 € (pôv. 22,90 €) | 18,90 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | min 18,90 / med 20,90 (n=2) |
+| Inovecká saláma ca 1,6 kg | 1 kg | 8,90 € (pôv. 10,90 €) | 8,90 €/kg | -18 % | 16.12.2026 – 22.12.2026 | – | min 8,90 / med 9,90 (n=2) |
+| Jemná saláma 150 g berger | 150 g | 1,99 € (pôv. 2,59 €) | 13,27 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | min 7,98 / med 9,90 (n=4) |
+| Jemná saláma 500 g berger | 500 g | 3,99 € (pôv. 4,49 €) | 7,98 €/kg | -11 % | 16.12.2026 – 22.12.2026 | – | min 7,98 / med 9,90 (n=4) |
+| Jemná saláma ca.3 kg berger | 1 kg | 8,90 € (pôv. 10,90 €) | 8,90 €/kg | -18 % | 16.12.2026 – 22.12.2026 | – | min 7,98 / med 9,90 (n=4) |
 | Karička maxi 240gr šunka | 240 g | 2,29 € (pôv. 3,29 €) | 9,54 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Klobása gašparík ca 2 kg | 1 kg | 13,90 € | 13,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Klobása gašparík ca 2 kg | 1 kg | 10,90 € (pôv. 13,90 €) | 10,90 €/kg | -21 % | 16.12.2026 – 22.12.2026 | – | min 10,90 / med 12,40 (n=2) |
 | Klobása na pečenie balicka 71/175412 | 1 kg | 14,50 € (pôv. 16,90 €) | 14,50 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | min 14,50 / med 14,50 (n=2) |
-| Klobása úd. na buko. dreve ca1 kg hôrk | 1 kg | 13,90 € | 13,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Kuracia šunka 100 g berger | 100 g | 2,45 € | 24,50 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Lahôdková oravská slanina ca 1,75 kg | 1 kg | 13,90 € | 13,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Klobása úd. na buko. dreve ca1 kg hôrk | 1 kg | 10,90 € (pôv. 13,90 €) | 10,90 €/kg | -21 % | 16.12.2026 – 22.12.2026 | – | min 10,90 / med 12,40 (n=2) |
+| Kuracia šunka 100 g berger | 100 g | 1,79 € (pôv. 2,45 €) | 17,90 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 21,20 (n=2) |
+| Lahôdková oravská slanina ca 1,75 kg | 1 kg | 10,90 € (pôv. 13,90 €) | 10,90 €/kg | -21 % | 16.12.2026 – 22.12.2026 | – | min 10,90 / med 12,40 (n=2) |
 | Liptov oštiepok neúdený plátky 90 g | 90 g | 1,49 € (pôv. 2,19 €) | 16,56 €/kg | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Maďarská klobása ex. pálivá ca.400 g hôrk | 1 kg | 13,90 € | 13,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Moravské mäso ca.1 kg pozana | 1 kg | 12,90 € | 12,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 8,90 / med 10,90 (n=2) |
-| Morčacia šunka 100 g berger | 100 g | 2,69 € | 26,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Oravská slanina 250 g leco | 250 g | 3,29 € | 13,16 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 11,96 / med 12,56 (n=2) |
+| Maďarská klobása ex. pálivá ca.400 g hôrk | 1 kg | 11,90 € (pôv. 13,90 €) | 11,90 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 12,90 (n=2) |
+| Moravské mäso ca.1 kg pozana | 1 kg | 7,50 € (pôv. 12,90 €) | 7,50 €/kg | -41 % | 16.12.2026 – 22.12.2026 | – | min 7,50 / med 8,90 (n=3) |
+| Morčacia šunka 100 g berger | 100 g | 1,79 € (pôv. 2,69 €) | 17,90 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 22,40 (n=2) |
+| Oravská slanina 250 g leco | 250 g | 2,99 € (pôv. 3,29 €) | 11,96 €/kg | -9 % | 16.12.2026 – 22.12.2026 | – | min 11,96 / med 11,96 (n=3) |
 | Parížsky šalát 500 g bod | 500 g | 2,99 € (pôv. 4,79 €) | 5,98 €/kg | -37 % | 16.12.2026 – 22.12.2026 | – | min 5,98 / med 6,63 (n=4) |
 | Parížsky šalát premium ca.1 kg bod | 1 kg | 7,50 € (pôv. 9,50 €) / appka: 6,90 € | 7,50 €/kg | -27 % | 16.12.2026 – 22.12.2026 | BILLA Bonus | min 5,98 / med 6,63 (n=4) |
 | Pečená klobása | 1 kg | 14,50 € (pôv. 16,90 €) | 14,50 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | min 14,50 / med 14,50 (n=2) |
-| Pečená šunka 100 g berger | 100 g | 2,45 € | 24,50 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Pečená šunka 100 g berger | 100 g | 1,79 € (pôv. 2,45 €) | 17,90 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 21,20 (n=2) |
 | Pinsa šunka-syr-kukurica 140 g | 140 g | 1,29 € / appka: 1,09 € | 7,79 €/kg | -16 % | 16.12.2026 – 22.12.2026 | BILLA Bonus | min 6,07 / med 6,33 (n=2) |
-| Prava susena sunka 100 g | 100 g | 2,19 € | 21,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 18,90 (n=2) |
-| Pressburg saláma ca.0,7 kg tauris | 1 kg | 18,90 € | 18,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Rímska šunka s medom berger 100 g | 100 g | 2,45 € | 24,50 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Tradicna berto sunka 100 g | 100 g | 1,99 € | 19,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 17,90 (n=2) |
-| Tradicna berto sunka morcacia 100 g | 100 g | 1,99 € | 19,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 16,90 (n=4) |
-| Tradicna poctiva sunka 100 g | 100 g | 1,99 € | 19,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 17,90 (n=2) |
-| Tradičná berto šunka morčacia cca 0,5 kg | 1 kg | 17,90 € | 17,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 16,90 (n=4) |
+| Prava susena sunka 100 g | 100 g | 1,59 € (pôv. 2,19 €) | 15,90 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 15,90 (n=3) |
+| Pressburg saláma ca.0,7 kg tauris | 1 kg | 14,90 € (pôv. 18,90 €) | 14,90 €/kg | -21 % | 16.12.2026 – 22.12.2026 | – | min 14,90 / med 16,90 (n=2) |
+| Rímska šunka s medom berger 100 g | 100 g | 1,79 € (pôv. 2,45 €) | 17,90 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 21,20 (n=2) |
+| Tradicna berto sunka 100 g | 100 g | 1,59 € (pôv. 1,99 €) | 15,90 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 15,90 (n=3) |
+| Tradicna berto sunka morcacia 100 g | 100 g | 1,59 € (pôv. 1,99 €) | 15,90 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 15,90 (n=6) |
+| Tradicna poctiva sunka 100 g | 100 g | 1,59 € (pôv. 1,99 €) | 15,90 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 15,90 (n=3) |
+| Tradičná berto šunka morčacia cca 0,5 kg | 1 kg | 11,90 € (pôv. 17,90 €) | 11,90 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 15,90 (n=6) |
 | Tradičná oravská slanina ca.1,2 kg melek | 1 kg | 11,50 € (pôv. 13,90 €) | 11,50 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Tradičná šunka 100 g berger | 100 g | 2,45 € | 24,50 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Vip premium šunka ca.2,7 kg berto | 1 kg | 16,90 € | 16,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 14,40 (n=2) |
+| Tradičná šunka 100 g berger | 100 g | 1,79 € (pôv. 2,45 €) | 17,90 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 21,20 (n=2) |
+| Vip premium šunka ca.2,7 kg berto | 1 kg | 11,90 € (pôv. 16,90 €) | 11,90 €/kg | -29 % | 16.12.2026 – 22.12.2026 | – | min 11,90 / med 11,90 (n=3) |
 | Vlašský šalát 500 g bod | 500 g | 2,99 € (pôv. 3,99 €) | 5,98 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Vysočina saláma ca.800 g mecom | 1 kg | 6,90 € (pôv. 8,90 €) | 6,90 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | min 5,90 / med 6,90 (n=3) |
-| Wellness šunka 100 g berger | 100 g | 2,69 € | 26,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Wellness šunka 100 g berger | 100 g | 1,79 € (pôv. 2,69 €) | 17,90 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 22,40 (n=2) |
 | Wrap hot strips 175 g - pierre baguette | 175 g | 2,69 € (pôv. 3,29 €) | 15,37 €/kg | -18 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Zipser párky 500 g 58% tauris | 500 g | 8,99 € | 17,98 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 17,94 (n=2) |
-| Zipser párky 71% ca.1,2 kg tauris | 1 kg | 17,90 € | 17,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 17,90 / med 17,94 (n=2) |
-| Zipser šunka ca.2,2 kg tauris | 1 kg | 18,90 € | 18,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Zipser šunka orginál 250 g tauris | 250 g | 4,99 € | 19,96 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Zipser párky 500 g 58% tauris | 500 g | 5,99 € (pôv. 8,99 €) | 11,98 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 14,94 (n=4) |
+| Zipser párky 71% ca.1,2 kg tauris | 1 kg | 9,90 € (pôv. 17,90 €) | 9,90 €/kg | -44 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 14,94 (n=4) |
+| Zipser šunka ca.2,2 kg tauris | 1 kg | 9,90 € (pôv. 18,90 €) | 9,90 €/kg | -47 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 14,40 (n=2) |
+| Zipser šunka orginál 250 g tauris | 250 g | 4,29 € (pôv. 4,99 €) | 17,16 €/kg | -14 % | 16.12.2026 – 22.12.2026 | – | min 17,16 / med 18,56 (n=2) |
 | Údená slanina s kožou ca.1,2 kg mecom | 1 kg | 6,90 € (pôv. 8,50 €) | 6,90 €/kg | -18 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Údená šunka bez kosti ca.9 kg mecom | 1 kg | 6,99 € | 6,99 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 4,99 / med 5,99 (n=2) |
-| Údené nohy ca. 1,3 kg melek | 1 kg | 4,90 € | 4,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 3,90 / med 4,40 (n=2) |
-| Údené rolované plece ca.12 kg kostelec | 1 kg | 4,99 € | 4,99 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 3,99 / med 4,49 (n=2) |
-| Ďulajská klobása 80 g agro food | 80 g | 2,19 € | 27,38 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Údená šunka bez kosti ca.9 kg mecom | 1 kg | 4,30 € (pôv. 6,99 €) | 4,30 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | min 4,30 / med 4,99 (n=3) |
+| Údené nohy ca. 1,3 kg melek | 1 kg | 3,90 € (pôv. 4,90 €) | 3,90 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 3,90 / med 3,90 (n=3) |
+| Údené rolované plece ca.12 kg kostelec | 1 kg | 3,60 € (pôv. 4,99 €) | 3,60 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | min 3,60 / med 3,99 (n=3) |
+| Ďulajská klobása 80 g agro food | 80 g | 1,69 € (pôv. 2,19 €) | 21,13 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | min 21,13 / med 24,25 (n=2) |
 
 ## Ryby a morské plody (34)
 
@@ -325,18 +313,18 @@
 | Hera 250 g | 250 g | 0,79 € (pôv. 2,29 €) | 3,16 €/kg | -65 % | 16.12.2026 – 22.12.2026 | – | min 3,16 / med 3,16 (n=5) |
 | Hermelínek 80gr | 80 g | 1,39 € (pôv. 1,69 €) | 17,38 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Karicka maxi 240 g tavený syr | 240 g | 2,29 € (pôv. 3,29 €) | 9,54 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Karička klasik 125gr | 125 g | 1,75 € | 14,00 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Karička lacto minus 120 g | 120 g | 2,49 € | 20,75 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 14,92 / med 17,84 (n=2) |
-| Karička light 125gr | 125 g | 1,75 € | 14,00 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Karička klasik 125gr | 125 g | 1,39 € (pôv. 1,75 €) | 11,12 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 11,12 / med 12,56 (n=2) |
+| Karička lacto minus 120 g | 120 g | 1,79 € (pôv. 2,49 €) | 14,92 €/kg | -28 % | 16.12.2026 – 22.12.2026 | – | min 14,92 / med 14,92 (n=3) |
+| Karička light 125gr | 125 g | 1,39 € (pôv. 1,75 €) | 11,12 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 11,12 / med 12,56 (n=2) |
 | Karička maxi so smotanovou 240gr | 240 g | 2,29 € (pôv. 3,29 €) | 9,54 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Karička maxi črievko 140 g | 140 g | 2,19 € | 15,64 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 7,90 / med 9,90 (n=4) |
-| Karička maxi črievko s ementálom 140 g | 140 g | 2,19 € | 15,64 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 9,90 (n=3) |
-| Karička s ementálom 125 g | 125 g | 1,75 € | 14,00 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Karička s pažítkou 125 g | 125 g | 1,75 € | 14,00 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Karička so smotanou 125 g | 125 g | 1,75 € | 14,00 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Karička črievko 100 g | 100 g | 0,99 € (pôv. 1,65 €) | 9,90 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 7,90 / med 9,90 (n=4) |
-| Karička črievko lacto mínus 120 g | 140 g | 2,39 € | 17,07 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 12,79 / med 14,93 (n=2) |
-| Karička črievko s ementálom 100 g | 100 g | 0,99 € (pôv. 1,65 €) | 9,90 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 9,90 (n=3) |
+| Karička maxi črievko 140 g | 140 g | 1,39 € (pôv. 2,19 €) | 9,93 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 7,90 / med 9,90 (n=5) |
+| Karička maxi črievko s ementálom 140 g | 140 g | 1,39 € (pôv. 2,19 €) | 9,93 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 9,91 (n=4) |
+| Karička s ementálom 125 g | 125 g | 1,39 € (pôv. 1,75 €) | 11,12 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 11,12 / med 12,56 (n=2) |
+| Karička s pažítkou 125 g | 125 g | 1,39 € (pôv. 1,75 €) | 11,12 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 11,12 / med 12,56 (n=2) |
+| Karička so smotanou 125 g | 125 g | 1,39 € (pôv. 1,75 €) | 11,12 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 11,12 / med 12,56 (n=2) |
+| Karička črievko 100 g | 100 g | 0,99 € (pôv. 1,65 €) | 9,90 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 7,90 / med 9,90 (n=5) |
+| Karička črievko lacto mínus 120 g | 140 g | 1,79 € (pôv. 2,39 €) | 12,79 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | min 12,79 / med 12,79 (n=3) |
+| Karička črievko s ementálom 100 g | 100 g | 0,99 € (pôv. 1,65 €) | 9,90 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 9,91 (n=4) |
 | Karička črievko čili 100 g | 100 g | 0,99 € (pôv. 1,65 €) | 9,90 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 9,90 / med 9,90 (n=2) |
 | Kiri 200gr | 200 g | 2,59 € (pôv. 3,89 €) / appka: 2,69 € | 12,95 €/kg | -30 % | 16.12.2026 – 22.12.2026 | BILLA Bonus | min 12,95 / med 13,20 (n=2) |
 | Ks hermelín krémový 120gr | 120 g | 1,49 € (pôv. 2,09 €) | 12,42 €/kg | -28 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -434,7 +422,7 @@
 | Zvol. jog. gr. typu trstinový cukor 320 g | 320 g | 0,99 € (pôv. 1,59 €) | 3,09 €/kg | -37 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Zvolenský smot.jog.grécky typ biely 1 kg | 1 kg | 3,59 € (pôv. 4,29 €) | 3,59 €/kg | -16 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 
-## Pečivo (15)
+## Pečivo (14)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -444,17 +432,16 @@
 | Croissant zakriv.100 g(85 g) transtr. | 85 g | 0,79 € (pôv. 0,99 €) | 9,29 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Donut škoricový s jablkovou náplňou 65 g | 65 g | 0,39 € (pôv. 0,49 €) | 6,00 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Droždie 42gr fala | 42 g | 0,25 € (pôv. 0,36 €) | 5,95 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | min 5,95 / med 5,95 (n=2) |
-| Franc.bageta stredná 120 g(110 g) la lorr. | 110 g | 0,35 € | 3,18 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Horal kváskový chlieb 405 g minit | 405 g | 1,89 € | 4,67 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 3,68 / med 4,17 (n=2) |
+| Franc.bageta stredná 120 g(110 g) la lorr. | 110 g | 0,25 € (pôv. 0,35 €) | 2,27 €/kg | -28 % | 16.12.2026 – 22.12.2026 | – | min 2,27 / med 2,73 (n=2) |
+| Horal kváskový chlieb 405 g minit | 405 g | 1,49 € (pôv. 1,89 €) | 3,68 €/kg | -21 % | 16.12.2026 – 22.12.2026 | – | min 3,68 / med 3,68 (n=3) |
 | Hot dog 110 g(96 g) minit | 96 g | 0,45 € (pôv. 0,58 €) | 4,69 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kaizerka natural 55 g profrost | 55 g | 0,08 € (pôv. 0,12 €) | 1,46 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Kváskový slovenský chlieb 405 g | 405 g | 1,39 € (pôv. 1,79 €) | 3,43 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Marlenka - medová torta 800gr | 800 g | 9,99 € (pôv. 14,29 €) | 12,49 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Marlenka čokoládová torta 800 g | 800 g | 9,99 € (pôv. 14,29 €) | 12,49 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Olz vianočka 500 g | 500 g | 2,29 € (pôv. 4,09 €) | 4,58 €/kg | -44 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Praclíková koruna 300 g | 300 g | 1,39 € (pôv. 1,69 €) | 4,63 €/kg | -17 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 
-## Trvanlivé potraviny (68)
+## Trvanlivé potraviny (67)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -489,7 +476,6 @@
 | Kakaové mini šišky 100 g | 100 g | 2,19 € (pôv. 3,49 €) | 21,90 €/kg | -37 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kit kat cereálie 385 g | 385 g | 3,29 € (pôv. 5,39 €) | 8,55 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Korunný cukor práškový 500 g | 500 g | 0,69 € (pôv. 0,99 €) | 1,38 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Kvasená kapusta extra 1,2 kg | 1,2 kg | 1,79 € (pôv. 2,79 €) | 1,49 €/kg | -35 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Madeta lipánek duo maxi kakao-banán 130 g | 130 g | 0,69 € (pôv. 1,15 €) | 5,31 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Medas med kvetový zlatý úľ 900 g | 900 g | 3,59 € (pôv. 4,79 €) | 3,99 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Nestle nesquik jahoda cereálie 450 g | 450 g | 3,29 € (pôv. 5,39 €) | 7,31 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -679,7 +665,7 @@
 | Merci 250 g | 250 g | 4,79 € (pôv. 6,99 €) | 19,16 €/kg | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Merci adv. kalendár 263 g | 263 g | 13,99 € (pôv. 18,99 €) | 53,19 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Merci crispy 250 g | 250 g | 4,79 € (pôv. 6,99 €) | 19,16 €/kg | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Merci mliecna 250 g | 250 g | 4,79 € (pôv. 6,99 €) | 19,16 €/kg | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Merci horká 250 g | 250 g | 4,79 € (pôv. 6,99 €) | 19,16 €/kg | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Merci mousse dezert 210 g | 210 g | 4,79 € (pôv. 6,99 €) | 22,81 €/kg | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Merci santa 60 g | 60 g | 1,69 € (pôv. 2,29 €) | 28,17 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Merci vianočný santa 120 g | 120 g | 3,39 € (pôv. 4,59 €) | 28,25 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -919,7 +905,7 @@
 | Teekanne wof čierna ríbezľa 50 g | 50 g | 0,99 € (pôv. 1,85 €) | 19,80 €/kg | -46 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Teekanne wof čučoriedka ov.čaj 45 g | 45 g | 0,99 € (pôv. 1,85 €) | 22,00 €/kg | -46 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 
-## Alkoholické nápoje (77)
+## Alkoholické nápoje (79)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -942,6 +928,9 @@
 | Finlandia vodka cranberry 37,5% 0,7 l | 0,7 l | 11,99 € (pôv. 17,49 €) | 17,13 €/l | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Gin beefeater grapefruit 37,5% 0,7 l | 0,7 l | 13,99 € (pôv. 17,99 €) | 19,99 €/l | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Hanácka vodka originál 37,5% 0,7 l | 0,7 l | 8,49 € (pôv. 11,49 €) | 12,13 €/l | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Hubert de luxe nealkoholický 0,75 l | 0,75 l | 4,99 € (pôv. 7,99 €) | 6,65 €/l | -37 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Hubert de luxe rosé šumivé víno 0,75 l | 0,75 l | 4,99 € (pôv. 7,89 €) | 6,65 €/l | -36 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Hubert de luxe šumivé víno 0,75 l | 0,75 l | 4,99 € (pôv. 7,89 €) | 6,65 €/l | -36 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Jägermeister likér 35% 0,7 l | 0,7 l | 12,99 € (pôv. 18,99 €) | 18,56 €/l | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Jägermeister orange 33% 0,7 l | 0,7 l | 12,99 € (pôv. 18,99 €) | 18,56 €/l | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Lik.dezert whisky and cherry 220 g | 220 g | 5,49 € (pôv. 8,99 €) | 24,96 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -956,7 +945,6 @@
 | Marsen marhuľovica traditional 42% 0,5 l | 0,5 l | 17,99 € (pôv. 21,99 €) | 35,98 €/l | -18 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Marsen slivovica traditional 42% 0,5 l | 0,5 l | 17,99 € (pôv. 21,99 €) | 35,98 €/l | -18 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Maspoma muškátový orech mletý 20 g | 20 g | 0,89 € (pôv. 1,15 €) | 44,50 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Mc intyre s.whisky 3y 40% 0,7 l | 0,7 l | 8,49 € (pôv. 10,99 €) | 12,13 €/l | -22 % | 16.12.2026 – 22.12.2026 | – | min 9,37 / med 12,13 (n=4) |
 | Movino alibernet vzh vášeň 0,75 l | 0,75 l | 3,99 € (pôv. 7,19 €) | 5,32 €/l | -44 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Movino devín vzh vášeň 0,75 l | 0,75 l | 3,99 € (pôv. 7,19 €) | 5,32 €/l | -44 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Movino dunaj vzh vášeň 0,75 l | 0,75 l | 3,99 € (pôv. 7,19 €) | 5,32 €/l | -44 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -964,7 +952,7 @@
 | Movino rul.modré rosé vzh vášeň 0,75 l | 0,75 l | 3,99 € (pôv. 7,19 €) | 5,32 €/l | -44 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Movino tramín červený vášeň vzh 0,75 l | 0,75 l | 3,99 € (pôv. 7,19 €) | 5,32 €/l | -44 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Orion figúrky krémové vaj.likér 333 g | 333 g | 7,49 € (pôv. 11,99 €) | 22,49 €/kg | -37 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Pilsner urquell 4x0,5 l plech retro pack | 2 l | 6,09 € | 3,05 €/l | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Pilsner urquell 4x0,5 l plech retro pack | 2 l | 4,99 € (pôv. 6,09 €) | 2,50 €/l | -18 % | 16.12.2026 – 22.12.2026 | – | min 2,50 / med 2,77 (n=2) |
 | St.nicolaus klasik borovička 38% 0,7 l | 0,7 l | 9,99 € / appka: 6,49 € | 9,27 €/l | -35 % | 16.12.2026 – 22.12.2026 | BILLA Bonus | nové (n=1) |
 | St.nicolaus klasik kop. slivka 40% 0,7 l | 0,7 l | 9,99 € / appka: 6,49 € | 9,27 €/l | -35 % | 16.12.2026 – 22.12.2026 | BILLA Bonus | nové (n=1) |
 | St.nicolaus klasik tuzemský um 38% 0,7 l | 0,7 l | 9,99 € / appka: 6,49 € | 9,27 €/l | -35 % | 16.12.2026 – 22.12.2026 | BILLA Bonus | nové (n=1) |
@@ -1007,7 +995,7 @@
 |---|---|---:|---:|---:|---|---|---|
 | Lucka dojčenská veľmi jemne per 1.5 l pet | 1,5 l | 0,49 € (pôv. 0,79 €) | 0,33 €/l | -37 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 
-## Ostatné potraviny (245)
+## Ostatné potraviny (244)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -1016,7 +1004,6 @@
 | After eight vianočný fondan 57 g | 57 g | 2,99 € (pôv. 3,99 €) | 52,46 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Airwaves cassis dražé v dóze 64 g | 64 g | 2,19 € (pôv. 3,29 €) | 34,22 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Airwaves extreme dražé v dóze 64 g | 64 g | 2,19 € (pôv. 3,29 €) | 34,22 €/kg | -33 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Akcia brav.krk bez kosti ca.8,5 kg | 1 kg | 4,19 € (pôv. 5,79 €) | 4,19 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Anjel mliečny 60 g | 60 g | 2,39 € (pôv. 3,29 €) | 39,83 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Arabelky 235 g | 235 g | 2,79 € (pôv. 3,79 €) | 11,87 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Bebedobré ráno orieškové s medom 360 g | 360 g | 2,49 € (pôv. 3,99 €) / appka: 2,19 € | 6,92 €/kg | -45 % | 16.12.2026 – 22.12.2026 | BILLA Bonus | min 6,09 / med 6,50 (n=2) |
@@ -1100,7 +1087,7 @@
 | Knoppers minis 200 g | 200 g | 2,99 € (pôv. 3,99 €) | 14,95 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kolekcia detské duté figúrky 430 g | 430 g | 8,99 € (pôv. 13,99 €) | 20,91 €/kg | -35 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kolekcia pln.gulí m.k.h. 504 g | 504 g | 11,99 € (pôv. 18,99 €) | 23,79 €/kg | -36 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Kostel.uherák 380 g kostelec | 380 g | 6,99 € | 18,40 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Kostel.uherák 380 g kostelec | 380 g | 4,19 € (pôv. 6,99 €) | 11,03 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | min 11,03 / med 14,71 (n=2) |
 | Kostelecký křemešník 100 g kostelec | 100 g | 1,79 € (pôv. 2,45 €) | 17,90 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 17,90 (n=3) |
 | Kostelecký uherák 100 g kostelec | 100 g | 1,79 € (pôv. 2,39 €) | 17,90 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | min 15,90 / med 17,90 (n=3) |
 | Kubík 100% ovoc.kaps.brosk-mrk-jabl 100 g | 100 g | 0,39 € (pôv. 0,65 €) | 3,90 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -1115,7 +1102,7 @@
 | Kvety vianocná ruza extra v crep.17cm | 1 ks | 9,99 € (pôv. 13,99 €) | 9,99 €/ks | -28 % | 16.12.2026 – 22.12.2026 | – | min 9,99 / med 9,99 (n=2) |
 | Kvety vianocná ruza mini 6cm | 1 ks | 2,99 € (pôv. 3,99 €) | 2,99 €/ks | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Kvety vianocná ruza v crepníku 12cm cure | 1 ks | 4,99 € (pôv. 6,49 €) | 4,99 €/ks | -23 % | 16.12.2026 – 22.12.2026 | – | min 4,99 / med 4,99 (n=2) |
-| Křemešník 380 g kostelec | 380 g | 5,89 € | 15,50 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Křemešník 380 g kostelec | 380 g | 4,19 € (pôv. 5,89 €) | 11,03 €/kg | -28 % | 16.12.2026 – 22.12.2026 | – | min 11,03 / med 13,27 (n=2) |
 | Labello balzam na pery cherry | 4,8 g | 2,59 € (pôv. 2,99 €) | 539,58 €/kg | -13 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Lahôdkové vajce 150 g | 150 g | 1,09 € (pôv. 1,29 €) | 7,27 €/kg | -15 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Lentilky mini box christmas 3x18.7 g | 56,1 g | 2,69 € (pôv. 3,59 €) | 47,95 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -1134,7 +1121,7 @@
 | Little santa helper 5x10g | 50 g | 3,49 € (pôv. 4,99 €) | 69,80 €/kg | -30 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Lotus biscoff mikulas 85 g | 85 g | 0,89 € (pôv. 1,29 €) | 10,47 €/kg | -31 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Lucka pre dojčatá bez co2 1,5 l pet | 1,5 l | 0,49 € (pôv. 0,79 €) | 0,33 €/l | -37 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Luncheonmeat 190 g gašparík | 190 g | 2,49 € | 13,11 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Luncheonmeat 190 g gašparík | 190 g | 1,99 € (pôv. 2,49 €) | 10,47 €/kg | -20 % | 16.12.2026 – 22.12.2026 | – | min 10,47 / med 11,79 (n=2) |
 | M&m's & friends adventný kalendár 361 g | 361 g | 12,49 € (pôv. 16,99 €) | 34,60 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | M&m's peanut vianocná edícia 125 g | 125 g | 1,99 € (pôv. 2,79 €) | 15,92 €/kg | -28 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Madeta lipánek kokos 130 g | 130 g | 0,69 € (pôv. 1,15 €) | 5,31 €/kg | -40 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -1150,14 +1137,14 @@
 | Maspoma majoránka čistená 7 g | 7 g | 0,59 € (pôv. 0,65 €) | 84,29 €/kg | -9 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Maspoma rasca mletá 25 g | 25 g | 0,49 € (pôv. 0,59 €) | 19,60 €/kg | -16 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Maspoma škorica mletá 20 g | 20 g | 0,49 € (pôv. 0,59 €) | 24,50 €/kg | -16 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Maťko šunk.pena 100 g tauris | 100 g | 1,29 € | 12,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 6,90 / med 9,90 (n=2) |
+| Maťko šunk.pena 100 g tauris | 100 g | 0,69 € (pôv. 1,29 €) | 6,90 €/kg | -46 % | 16.12.2026 – 22.12.2026 | – | min 6,90 / med 6,90 (n=3) |
 | Men balzam po holení sensitive 100 ml | 100 ml | 9,79 € (pôv. 10,99 €) | 97,90 €/l | -10 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Metaxa 5* 38% 0,7 l | 0,7 l | 11,99 € (pôv. 15,49 €) | 17,13 €/l | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Mikulás s cokoládovým drazé 56 g | 56 g | 2,99 € (pôv. 3,99 €) | 53,39 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Mikuláš 60 g | 60 g | 2,19 € (pôv. 2,99 €) | 36,50 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Milko grecky jog.karamel 140 g | 140 g | 0,59 € (pôv. 0,75 €) | 4,21 €/kg | -21 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Milora cokoládové mince 96 g | 96 g | 1,39 € (pôv. 1,89 €) | 14,48 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Miško šunková pena 100 g tauris | 100 g | 1,29 € | 12,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | min 6,90 / med 9,90 (n=2) |
+| Miško šunková pena 100 g tauris | 100 g | 0,69 € (pôv. 1,29 €) | 6,90 €/kg | -46 % | 16.12.2026 – 22.12.2026 | – | min 6,90 / med 6,90 (n=3) |
 | Moscato de luxe 0,75 l | 0,75 l | 1,99 € (pôv. 3,09 €) | 2,65 €/l | -35 % | 16.12.2026 – 22.12.2026 | – | min 2,65 / med 3,32 (n=2) |
 | Moscato de luxe fragola 0,75 l | 0,75 l | 1,99 € (pôv. 3,09 €) | 2,65 €/l | -35 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Moscato de luxe free fragola 0,75 l | 0,75 l | 1,99 € (pôv. 3,79 €) | 2,65 €/l | -47 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -1189,7 +1176,7 @@
 | Podkovička štvorlístok z ml.čok.19 g | 19 g | 0,99 € (pôv. 1,39 €) | 52,11 €/kg | -28 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Pom-bär crizzlies kyslá smot/cibula 155 g | 155 g | 2,49 € (pôv. 2,99 €) | 16,07 €/kg | -16 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Pom-bär crizzlies original 155 g | 155 g | 2,49 € (pôv. 2,99 €) | 16,07 €/kg | -16 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Prešovský kabanos ca1,4 kg hôrka | 1 kg | 6,90 € | 6,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Prešovský kabanos ca1,4 kg hôrka | 1 kg | 6,50 € (pôv. 6,90 €) | 6,50 €/kg | -5 % | 16.12.2026 – 22.12.2026 | – | min 6,50 / med 6,70 (n=2) |
 | Radoma filety z alj.tresky exklusiv 400 g | 400 g | 3,59 € (pôv. 4,99 €) | 8,98 €/kg | -28 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Rajč.koktejlové saluoso 300 g chute sk | 300 g | 1,39 € (pôv. 2,79 €) | 4,63 €/kg | -50 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Rocher mikulás 70 g | 70 g | 3,69 € (pôv. 4,99 €) | 52,71 €/kg | -26 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -1210,7 +1197,7 @@
 | Snehuliak 75 g | 75 g | 2,99 € (pôv. 3,99 €) | 39,87 €/kg | -25 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Syrokrém xxl 200gr so šunkou | 200 g | 1,99 € (pôv. 3,29 €) | 9,95 €/kg | -39 % | 16.12.2026 – 22.12.2026 | – | min 9,95 / med 9,95 (n=2) |
 | Syrokrém črievko 90 g | 90 g | 0,99 € (pôv. 1,29 €) | 11,00 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Tatarsky biftek zo stehna 200 g | 200 g | 4,39 € | 21,95 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Tatarsky biftek zo stehna 200 g | 200 g | 3,59 € (pôv. 4,39 €) | 17,95 €/kg | -18 % | 16.12.2026 – 22.12.2026 | – | min 17,95 / med 19,95 (n=2) |
 | Tina mak 100% 200 g | 200 g | 1,39 € (pôv. 1,55 €) | 6,95 €/kg | -10 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Toffiffee santa a kamaráti 375 g | 375 g | 5,49 € (pôv. 8,99 €) | 14,64 €/kg | -38 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Toy story pop ups - lízanka 10 g | 10 g | 2,09 € (pôv. 2,89 €) | 209,00 €/kg | -27 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
@@ -1255,4 +1242,4 @@
 | Zvol. jog. gr. typu čoko kokos 125 g | 125 g | 0,69 € (pôv. 0,85 €) | 5,52 €/kg | -18 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Zvol. jog. grécky typ biely 2% 125 g | 125 g | 0,69 € (pôv. 0,89 €) | 5,52 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
 | Zvol.jog. grécky typ višňa 2% 125 g | 125 g | 0,69 € (pôv. 0,89 €) | 5,52 €/kg | -22 % | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
-| Údená plnená panenka ca 700 g | 1 kg | 16,90 € | 16,90 €/kg | – | 16.12.2026 – 22.12.2026 | – | nové (n=1) |
+| Údená plnená panenka ca 700 g | 1 kg | 12,90 € (pôv. 16,90 €) | 12,90 €/kg | -23 % | 16.12.2026 – 22.12.2026 | – | min 12,90 / med 14,90 (n=2) |

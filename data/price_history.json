@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "window_days": 90,
-  "updated_at": "2026-12-17T12:31:57+01:00",
+  "updated_at": "2026-12-21T13:48:52+01:00",
   "records": [
     {
       "chain": "Kaufland",
@@ -366,6 +366,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "akcia brav plece",
+      "display_name": "Akcia brav.plece bez kosti ca.",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -743,6 +756,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "anglicka slanina leco",
+      "display_name": "Anglická slanina",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 13.96,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -1188,6 +1214,19 @@
     },
     {
       "chain": "Kaufland",
+      "canonical_key": "baileys chocolat cokolada",
+      "display_name": "Baileys Chocolat",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 27.98,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Kaufland",
       "canonical_key": "baker street zavin kvaskovy makovy kakaovy orechovy",
       "display_name": "Baker Street Závin kváskový",
       "category": "Pečivo",
@@ -1406,6 +1445,32 @@
       "valid_from": "2026-12-17",
       "valid_to": "2026-12-20",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "banany",
+      "display_name": "Banány",
+      "category": "Ovocie a zelenina",
+      "base_unit": "€/kg",
+      "unit_price": 0.69,
+      "is_drained_weight": false,
+      "requires_app": true,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "banany",
+      "display_name": "Banány",
+      "category": "Ovocie a zelenina",
+      "base_unit": "€/kg",
+      "unit_price": 0.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Tesco",
@@ -3683,6 +3748,19 @@
       "seen_date": "2026-12-12"
     },
     {
+      "chain": "Kaufland",
+      "canonical_key": "bozkov vajecny liker",
+      "display_name": "Božkov Vaječný likér",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 6.38,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
       "chain": "Billa",
       "canonical_key": "br bravcovy rezen vysmazany blasko",
       "display_name": "Br bravčový rezeň vysmážaný",
@@ -3824,6 +3902,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "bratislavska klobasa horka",
+      "display_name": "Bratislavská klobása ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 11.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -3987,6 +4078,19 @@
       "display_name": "brav.plece bal.pult ca.",
       "category": "Mäso a hydina",
       "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "brav plece",
+      "display_name": "brav.plece bal.pult ca.",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
       "unit_price": 4.69,
       "is_drained_weight": false,
       "requires_app": false,
@@ -4097,6 +4201,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "bravc plece v celku",
+      "display_name": "bravč. plece bk v celku pult.",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -4372,6 +4489,32 @@
       "seen_date": "2026-12-17"
     },
     {
+      "chain": "Lidl",
+      "canonical_key": "bravcove kare",
+      "display_name": "Bravčové karé",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.69,
+      "is_drained_weight": false,
+      "requires_app": true,
+      "valid_from": "2026-W52",
+      "valid_to": "2026-W52",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "bravcove kare",
+      "display_name": "Bravčové karé",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-W52",
+      "valid_to": "2026-W52",
+      "seen_date": "2026-12-21"
+    },
+    {
       "chain": "Tesco",
       "canonical_key": "bravcove kare",
       "display_name": "Bravčové karé bez kosti",
@@ -4494,6 +4637,19 @@
       "display_name": "Bravčové mäso vo vlast. šťave",
       "category": "Mäso a hydina",
       "base_unit": "€/kg",
+      "unit_price": 10.69,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "bravcove maso vo vlast stave gaspa",
+      "display_name": "Bravčové mäso vo vlast. šťave",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
       "unit_price": 13.31,
       "is_drained_weight": false,
       "requires_app": false,
@@ -4513,6 +4669,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "bravcove plece",
+      "display_name": "Bravčové plece bez kosti 363 pult",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -4604,6 +4773,19 @@
       "valid_from": "",
       "valid_to": "2026-12-24",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "bravcovy gulas z pleca",
+      "display_name": "(vr) bravčový guláš z pleca",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -4968,6 +5150,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "cabajska klobasa agro food",
+      "display_name": "Cabajská klobása",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 21.13,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -5399,6 +5594,19 @@
       "seen_date": "2026-12-17"
     },
     {
+      "chain": "Lidl",
+      "canonical_key": "cela fileta z lososa",
+      "display_name": "Celá fileta z lososa",
+      "category": "Ryby a morské plody",
+      "base_unit": "€/kg",
+      "unit_price": 13.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-W52",
+      "valid_to": "2026-W52",
+      "seen_date": "2026-12-21"
+    },
+    {
       "chain": "Tesco",
       "canonical_key": "celebrations dezertna zmes",
       "display_name": "Celebrations dezertná zmes",
@@ -5592,6 +5800,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "cesnakovy bok le&co",
+      "display_name": "Cesnakový bok",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 11.96,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -5904,6 +6125,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "chopok salama mecom",
+      "display_name": "Chopok saláma ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 10.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -6359,6 +6593,58 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "coca cola coca cola zero fanta sprite",
+      "display_name": "Coca-Cola/Coca-Cola Zero/Fanta/Sprite",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 0.7,
+      "is_drained_weight": false,
+      "requires_app": true,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "coca cola coca cola zero fanta sprite",
+      "display_name": "Coca-Cola/Coca-Cola Zero/Fanta/Sprite",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 0.75,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "coca cola coca cola zero fanta sprite fanta regular",
+      "display_name": "Coca-Cola/Coca-Cola Zero/Fanta/Sprite (FANTA Regular)",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 0.7,
+      "is_drained_weight": false,
+      "requires_app": true,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "coca cola coca cola zero fanta sprite fanta regular",
+      "display_name": "Coca-Cola/Coca-Cola Zero/Fanta/Sprite (FANTA Regular)",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 0.75,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -8056,6 +8342,19 @@
       "display_name": "Detské párky bez e ca.",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 9.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "detske parky bez e horka",
+      "display_name": "Detské párky bez e ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 12.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -9694,6 +9993,19 @@
       "display_name": "Ďulajská klobása",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 21.13,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "dulajska klobasa agro food",
+      "display_name": "Ďulajská klobása",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 27.38,
       "is_drained_weight": false,
       "requires_app": false,
@@ -10573,6 +10885,19 @@
       "seen_date": "2026-12-17"
     },
     {
+      "chain": "Kaufland",
+      "canonical_key": "fernet stock",
+      "display_name": "Fernet Stock",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 12.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
       "chain": "Tesco",
       "canonical_key": "fernet stock",
       "display_name": "Fernet Stock",
@@ -10844,6 +11169,19 @@
       "valid_from": "",
       "valid_to": "2026-12-24",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "figaro cokolada poleva mliecna",
+      "display_name": "Figaro čokoláda",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 11.0,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Tesco",
@@ -11410,6 +11748,19 @@
       "display_name": "Flamengo saláma ca",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 13.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "flamengo salama",
+      "display_name": "Flamengo saláma ca",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 16.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -11481,6 +11832,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "franc bageta stredna la lorr",
+      "display_name": "Franc.bageta stredná",
+      "category": "Pečivo",
+      "base_unit": "€/kg",
+      "unit_price": 2.27,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -12654,6 +13018,19 @@
     },
     {
       "chain": "Kaufland",
+      "canonical_key": "golden ladova",
+      "display_name": "Golden Ľadová",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 13.98,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Kaufland",
       "canonical_key": "golden ladova liehovina",
       "display_name": "Golden Ľadová Liehovina",
       "category": "Alkoholické nápoje",
@@ -13119,6 +13496,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "gurman sunka",
+      "display_name": "Gurman sunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 15.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -13626,6 +14016,19 @@
       "valid_from": "",
       "valid_to": "2026-12-28",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "hami prikrm",
+      "display_name": "HAMI príkrm",
+      "category": "Detská výživa",
+      "base_unit": "€/kg",
+      "unit_price": 5.16,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Tesco",
@@ -14790,6 +15193,19 @@
       "display_name": "Horal kváskový chlieb",
       "category": "Pečivo",
       "base_unit": "€/kg",
+      "unit_price": 3.68,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "horal kvaskovy chlieb minit",
+      "display_name": "Horal kváskový chlieb",
+      "category": "Pečivo",
+      "base_unit": "€/kg",
       "unit_price": 4.67,
       "is_drained_weight": false,
       "requires_app": false,
@@ -14926,6 +15342,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "hovadzia klobasa",
+      "display_name": "Hovädzia klobása ca",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 18.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -15147,6 +15576,45 @@
       "valid_from": "",
       "valid_to": "2026-12-17",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "hubert de luxe nealkoholicky",
+      "display_name": "Hubert de luxe nealkoholický",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 6.65,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "hubert de luxe rose sumive vino",
+      "display_name": "Hubert de luxe rosé šumivé víno",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 6.65,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "hubert de luxe sumive vino",
+      "display_name": "Hubert de luxe šumivé víno",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 6.65,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -15420,6 +15888,19 @@
       "valid_from": "",
       "valid_to": "2026-12-16",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "inovecka salama",
+      "display_name": "Inovecká saláma ca",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 8.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -15830,6 +16311,19 @@
       "display_name": "Jemná saláma ca.",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 8.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "jemna salama berger",
+      "display_name": "Jemná saláma ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 10.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -16096,6 +16590,32 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "jojo pajpky",
+      "display_name": "Jojo Pajpky",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 7.37,
+      "is_drained_weight": false,
+      "requires_app": true,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "jojo pajpky",
+      "display_name": "Jojo Pajpky",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 11.12,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -17620,6 +18140,19 @@
     },
     {
       "chain": "Lidl",
+      "canonical_key": "kapor pitvany",
+      "display_name": "Kapor pitvaný",
+      "category": "Ryby a morské plody",
+      "base_unit": "€/kg",
+      "unit_price": 6.5,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Lidl",
       "canonical_key": "kapor podkovicky",
       "display_name": "Kapor podkovičky",
       "category": "Ryby a morské plody",
@@ -17858,6 +18391,19 @@
       "display_name": "Karička maxi črievko",
       "category": "Mliečne výrobky a syry",
       "base_unit": "€/kg",
+      "unit_price": 9.93,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka crievko",
+      "display_name": "Karička maxi črievko",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
       "unit_price": 15.64,
       "is_drained_weight": false,
       "requires_app": false,
@@ -17923,6 +18469,19 @@
       "display_name": "Karička črievko lacto mínus",
       "category": "Mliečne výrobky a syry",
       "base_unit": "€/kg",
+      "unit_price": 12.79,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka crievko lacto minus",
+      "display_name": "Karička črievko lacto mínus",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
       "unit_price": 17.07,
       "is_drained_weight": false,
       "requires_app": false,
@@ -17955,6 +18514,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka crievko s ementalom",
+      "display_name": "Karička maxi črievko s ementálom",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
+      "unit_price": 9.93,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -18053,6 +18625,19 @@
       "display_name": "Karička klasik 125gr",
       "category": "Mliečne výrobky a syry",
       "base_unit": "€/kg",
+      "unit_price": 11.12,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka klasik 125gr",
+      "display_name": "Karička klasik 125gr",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
       "unit_price": 14.0,
       "is_drained_weight": false,
       "requires_app": false,
@@ -18079,12 +18664,38 @@
       "display_name": "Karička lacto minus",
       "category": "Mliečne výrobky a syry",
       "base_unit": "€/kg",
+      "unit_price": 14.92,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka lacto minus",
+      "display_name": "Karička lacto minus",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
       "unit_price": 20.75,
       "is_drained_weight": false,
       "requires_app": false,
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka light 125gr",
+      "display_name": "Karička light 125gr",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
+      "unit_price": 11.12,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -18131,6 +18742,19 @@
       "display_name": "Karička s ementálom",
       "category": "Mliečne výrobky a syry",
       "base_unit": "€/kg",
+      "unit_price": 11.12,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka s ementalom",
+      "display_name": "Karička s ementálom",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
       "unit_price": 14.0,
       "is_drained_weight": false,
       "requires_app": false,
@@ -18144,12 +18768,38 @@
       "display_name": "Karička s pažítkou",
       "category": "Mliečne výrobky a syry",
       "base_unit": "€/kg",
+      "unit_price": 11.12,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka s pazitkou",
+      "display_name": "Karička s pažítkou",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
       "unit_price": 14.0,
       "is_drained_weight": false,
       "requires_app": false,
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "karicka so smotanou",
+      "display_name": "Karička so smotanou",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
+      "unit_price": 11.12,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -18989,6 +19639,19 @@
       "display_name": "Klobása gašparík ca",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 10.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "klobasa gasparik",
+      "display_name": "Klobása gašparík ca",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 13.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -19021,6 +19684,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "klobasa ud na buko dreve ca1 kg hork",
+      "display_name": "Klobása úd. na buko. dreve ca1 kg hôrk",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 10.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -19574,6 +20250,19 @@
       "display_name": "Kostel.uherák",
       "category": "Ostatné potraviny",
       "base_unit": "€/kg",
+      "unit_price": 11.03,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "kostel uherak kostelec",
+      "display_name": "Kostel.uherák",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
       "unit_price": 18.4,
       "is_drained_weight": false,
       "requires_app": false,
@@ -19736,6 +20425,19 @@
       "valid_from": "",
       "valid_to": "2026-12-24",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "kremesnik kostelec",
+      "display_name": "Křemešník",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
+      "unit_price": 11.03,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -19990,6 +20692,19 @@
       "display_name": "Kuracia šunka",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 17.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "kuracia sunka berger",
+      "display_name": "Kuracia šunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 24.5,
       "is_drained_weight": false,
       "requires_app": false,
@@ -20074,6 +20789,19 @@
       "valid_from": "2026-W51",
       "valid_to": "2026-W51",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "kuracie prsne rezne",
+      "display_name": "Kuracie prsné rezne",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 4.49,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-W52",
+      "valid_to": "2026-W52",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Tesco",
@@ -20763,6 +21491,19 @@
       "valid_from": "",
       "valid_to": "2026-12-16",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "lahodkova oravska slanina",
+      "display_name": "Lahôdková oravská slanina ca",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 10.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -23201,6 +23942,19 @@
       "display_name": "Luncheonmeat",
       "category": "Ostatné potraviny",
       "base_unit": "€/kg",
+      "unit_price": 10.47,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "luncheonmeat gasparik",
+      "display_name": "Luncheonmeat",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
       "unit_price": 13.11,
       "is_drained_weight": false,
       "requires_app": false,
@@ -23311,6 +24065,19 @@
       "valid_from": "",
       "valid_to": "2026-12-16",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "madarska klobasa ex paliva hork",
+      "display_name": "Maďarská klobása ex. pálivá ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 11.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -23883,6 +24650,32 @@
       "valid_from": "2026-12-17",
       "valid_to": "2026-12-20",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "mandarinky klementinky",
+      "display_name": "Mandarínky Klementínky",
+      "category": "Ovocie a zelenina",
+      "base_unit": "€/kg",
+      "unit_price": 0.75,
+      "is_drained_weight": false,
+      "requires_app": true,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Lidl",
+      "canonical_key": "mandarinky klementinky",
+      "display_name": "Mandarínky Klementínky",
+      "category": "Ovocie a zelenina",
+      "base_unit": "€/kg",
+      "unit_price": 0.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-21",
+      "valid_to": "2026-12-27",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Kaufland",
@@ -24514,6 +25307,19 @@
       "display_name": "Maťko šunk.pena",
       "category": "Ostatné potraviny",
       "base_unit": "€/kg",
+      "unit_price": 6.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "matko sunk pena tauris",
+      "display_name": "Maťko šunk.pena",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
       "unit_price": 12.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -24559,6 +25365,19 @@
       "valid_from": "",
       "valid_to": "2027-01-03",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "matysak rizling",
+      "display_name": "Matyšák Rizling",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 4.25,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Kaufland",
@@ -24624,6 +25443,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "mb bravc plece v celku",
+      "display_name": "(vr) mb bravč. plece bk v celku",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 3.19,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -24910,6 +25742,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "merci horka",
+      "display_name": "Merci horká",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 19.16,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -26282,6 +27127,19 @@
       "display_name": "Miško šunková pena",
       "category": "Ostatné potraviny",
       "base_unit": "€/kg",
+      "unit_price": 6.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "misko sunkova pena tauris",
+      "display_name": "Miško šunková pena",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
       "unit_price": 12.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -26418,6 +27276,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "mlete maso z brav pleca",
+      "display_name": "mleté mäso z brav.pleca rozr.pult",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -26958,12 +27829,38 @@
       "display_name": "Moravské mäso ca.",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 7.5,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "moravske maso pozana",
+      "display_name": "Moravské mäso ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 12.9,
       "is_drained_weight": false,
       "requires_app": false,
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "morcacia sunka berger",
+      "display_name": "Morčacia šunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 17.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -27393,6 +28290,19 @@
       "valid_from": "",
       "valid_to": "2026-12-16",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "muller mix",
+      "display_name": "Müller Mix",
+      "category": "Mliečne výrobky a syry",
+      "base_unit": "€/kg",
+      "unit_price": 3.77,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Kaufland",
@@ -28160,6 +29070,19 @@
       "valid_from": "",
       "valid_to": "2026-12-16",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "nestle beba",
+      "display_name": "Nestlé Beba",
+      "category": "Detská výživa",
+      "base_unit": "€/l",
+      "unit_price": 4663.33,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Kaufland",
@@ -29644,6 +30567,19 @@
       "seen_date": "2026-12-17"
     },
     {
+      "chain": "Kaufland",
+      "canonical_key": "opavia zlate",
+      "display_name": "Opavia Zlaté",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 5.27,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
       "chain": "Tesco",
       "canonical_key": "opavia zlate",
       "display_name": "Opavia Zlaté",
@@ -29740,6 +30676,19 @@
       "display_name": "Oravská slanina",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 11.96,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "oravska slanina leco",
+      "display_name": "Oravská slanina",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 13.16,
       "is_drained_weight": false,
       "requires_app": false,
@@ -29772,6 +30721,19 @@
       "valid_from": "",
       "valid_to": "2026-12-24",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "oreo original",
+      "display_name": "Oreo Original",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 10.74,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -30006,6 +30968,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "orion deli cokoladova pistaciova orieskova",
+      "display_name": "Orion Deli",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 10.0,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Kaufland",
@@ -30305,6 +31280,19 @@
       "valid_from": "",
       "valid_to": "2026-12-24",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "orion margot v cokolade v cokolade mango a kokos",
+      "display_name": "Orion Margot",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 14.75,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Tesco",
@@ -31248,6 +32236,19 @@
       "display_name": "Pečená šunka",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 17.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "pecena sunka berger",
+      "display_name": "Pečená šunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 24.5,
       "is_drained_weight": false,
       "requires_app": false,
@@ -31657,6 +32658,19 @@
       "valid_from": "",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "pilsner urquell 4x0 retro pack",
+      "display_name": "Pilsner urquell 4x0",
+      "category": "Alkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 2.5,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -32418,6 +33432,19 @@
       "display_name": "Prava susena sunka",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 15.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "prava susena sunka",
+      "display_name": "Prava susena sunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 21.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -32479,6 +33506,19 @@
     },
     {
       "chain": "Kaufland",
+      "canonical_key": "president snack",
+      "display_name": "Président Snack",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 15.5,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Kaufland",
       "canonical_key": "president snack plesnovy syr",
       "display_name": "PRÉSIDENT Snack, Plesňový syr t. v s.",
       "category": "Mliečne výrobky a syry",
@@ -32496,12 +33536,38 @@
       "display_name": "Prešovský kabanos ca1",
       "category": "Ostatné potraviny",
       "base_unit": "€/kg",
+      "unit_price": 6.5,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "presovsky kabanos ca1 horka",
+      "display_name": "Prešovský kabanos ca1",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
       "unit_price": 6.9,
       "is_drained_weight": false,
       "requires_app": false,
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "pressburg salama tauris",
+      "display_name": "Pressburg saláma ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 14.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -32938,6 +34004,19 @@
       "display_name": "(r) balíček mix",
       "category": "Mäso a hydina",
       "base_unit": "€/kg",
+      "unit_price": 3.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "r balicek mix",
+      "display_name": "(r) balíček mix",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
       "unit_price": 4.99,
       "is_drained_weight": false,
       "requires_app": false,
@@ -32977,12 +34056,38 @@
       "display_name": "(r) bravčový balíček",
       "category": "Mäso a hydina",
       "base_unit": "€/kg",
+      "unit_price": 3.39,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "r bravcovy balicek",
+      "display_name": "(r) bravčový balíček",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
       "unit_price": 4.59,
       "is_drained_weight": false,
       "requires_app": false,
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "r bravcovy gulas z pleca",
+      "display_name": "(r) bravčový guláš z pleca",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -33074,6 +34179,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "r mb bravc plece v celku",
+      "display_name": "(r) mb bravč. plece bk v celku",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 3.19,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -33269,6 +34387,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "r vb bravc plece v celku",
+      "display_name": "(r) vb bravč. plece bk v celku",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -35364,6 +36495,19 @@
       "seen_date": "2026-12-12"
     },
     {
+      "chain": "Kaufland",
+      "canonical_key": "red bull",
+      "display_name": "Red Bull",
+      "category": "Nealkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 3.96,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
       "chain": "Tesco",
       "canonical_key": "red bull",
       "display_name": "Red Bull viac druhov",
@@ -35973,6 +37117,19 @@
       "valid_from": "",
       "valid_to": "2026-12-24",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "rimska sunka s medom berger",
+      "display_name": "Rímska šunka s medom berger",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 17.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -37195,6 +38352,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "sedita kavenky",
+      "display_name": "Sedita Kávenky",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 9.8,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Kaufland",
@@ -38459,6 +39629,19 @@
     },
     {
       "chain": "Kaufland",
+      "canonical_key": "storck werther s original smotanove s naplnou karamel smotana",
+      "display_name": "Storck Werther's Original",
+      "category": "Cukrovinky a pochutiny",
+      "base_unit": "€/kg",
+      "unit_price": 12.38,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Kaufland",
       "canonical_key": "sulinka mineralna voda",
       "display_name": "Sulinka Minerálna voda",
       "category": "Nealkoholické nápoje",
@@ -39067,6 +40250,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "tatarsky biftek zo stehna",
+      "display_name": "Tatarsky biftek zo stehna",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
+      "unit_price": 17.95,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -41934,6 +43130,19 @@
       "display_name": "Tradicna berto sunka",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 15.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "tradicna berto sunka",
+      "display_name": "Tradicna berto sunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 19.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -41966,6 +43175,32 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "tradicna berto sunka morcacia",
+      "display_name": "Tradičná berto šunka morčacia cca",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 11.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "tradicna berto sunka morcacia",
+      "display_name": "Tradicna berto sunka morcacia",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 15.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -42025,12 +43260,38 @@
       "display_name": "Tradicna poctiva sunka",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 15.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "tradicna poctiva sunka",
+      "display_name": "Tradicna poctiva sunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 19.9,
       "is_drained_weight": false,
       "requires_app": false,
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "tradicna sunka berger",
+      "display_name": "Tradičná šunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 17.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -42294,6 +43555,19 @@
     },
     {
       "chain": "Kaufland",
+      "canonical_key": "tuc",
+      "display_name": "Tuc Mini",
+      "category": "Trvanlivé potraviny",
+      "base_unit": "€/kg",
+      "unit_price": 9.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Kaufland",
       "canonical_key": "tuc krekery",
       "display_name": "Tuc mini Krekery",
       "category": "Trvanlivé potraviny",
@@ -42519,6 +43793,19 @@
       "display_name": "Úd.br.krkovička ca.",
       "category": "Mäso a hydina",
       "base_unit": "€/kg",
+      "unit_price": 4.3,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "ud br krkovicka mecom",
+      "display_name": "Úd.br.krkovička ca.",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
       "unit_price": 6.99,
       "is_drained_weight": false,
       "requires_app": false,
@@ -42551,6 +43838,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "udena lahodka z kare tauris",
+      "display_name": "Údená lahôdka z karé ca.",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 4.3,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -42597,6 +43897,19 @@
       "display_name": "Údená plnená panenka ca",
       "category": "Ostatné potraviny",
       "base_unit": "€/kg",
+      "unit_price": 12.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "udena plnena panenka",
+      "display_name": "Údená plnená panenka ca",
+      "category": "Ostatné potraviny",
+      "base_unit": "€/kg",
       "unit_price": 16.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -42629,6 +43942,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "udena sunka mecom",
+      "display_name": "Údená šunka bez kosti ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 4.3,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -42701,6 +44027,19 @@
       "display_name": "Údené nohy ca.",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 3.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "udene nohy melek",
+      "display_name": "Údené nohy ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 4.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -42733,6 +44072,19 @@
       "valid_from": "2026-12-09",
       "valid_to": "2026-12-15",
       "seen_date": "2026-12-12"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "udene rolovane plece kostelec",
+      "display_name": "Údené rolované plece ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 3.6,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -43006,6 +44358,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "vb bravc plece v celku",
+      "display_name": "(vr) vb bravč. plece bk v celku",
+      "category": "Mäso a hydina",
+      "base_unit": "€/kg",
+      "unit_price": 2.99,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -43637,6 +45002,19 @@
       "display_name": "Vip premium šunka ca.",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 11.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "vip sunka berto",
+      "display_name": "Vip premium šunka ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 16.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -44228,6 +45606,19 @@
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "wellness sunka berger",
+      "display_name": "Wellness šunka",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 17.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -44963,6 +46354,32 @@
       "display_name": "Zipser párky 71% ca.",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 9.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "zipser parky tauris",
+      "display_name": "Zipser párky",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 11.98,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "zipser parky tauris",
+      "display_name": "Zipser párky 71% ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 17.9,
       "is_drained_weight": false,
       "requires_app": false,
@@ -45002,12 +46419,38 @@
       "display_name": "Zipser šunka orginál",
       "category": "Údeniny a lahôdky",
       "base_unit": "€/kg",
+      "unit_price": 17.16,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "zipser sunka orginal tauris",
+      "display_name": "Zipser šunka orginál",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
       "unit_price": 19.96,
       "is_drained_weight": false,
       "requires_app": false,
       "valid_from": "2026-12-16",
       "valid_to": "2026-12-22",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Billa",
+      "canonical_key": "zipser sunka tauris",
+      "display_name": "Zipser šunka ca.",
+      "category": "Údeniny a lahôdky",
+      "base_unit": "€/kg",
+      "unit_price": 9.9,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "2026-12-16",
+      "valid_to": "2026-12-22",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Billa",
@@ -45346,6 +46789,19 @@
       "valid_from": "",
       "valid_to": "2026-12-24",
       "seen_date": "2026-12-17"
+    },
+    {
+      "chain": "Kaufland",
+      "canonical_key": "zlaty bazant radler plechovka",
+      "display_name": "Zlatý Bažant Radler 0,0%",
+      "category": "Nealkoholické nápoje",
+      "base_unit": "€/l",
+      "unit_price": 1.38,
+      "is_drained_weight": false,
+      "requires_app": false,
+      "valid_from": "",
+      "valid_to": "2026-12-24",
+      "seen_date": "2026-12-21"
     },
     {
       "chain": "Kaufland",
