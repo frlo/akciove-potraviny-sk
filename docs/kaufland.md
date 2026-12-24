@@ -1,6 +1,6 @@
 # Kaufland Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-21 13:48 CET
+- **Posledná aktualizácia:** 2026-12-24 13:14 CET
 - **Počet položiek:** 248
 - **Zdroj:** [zlacnene.sk (prísny filter predajcu: Kaufland)](https://www.zlacnene.sk/akciovy-tovar/kaufland/sk-potraviny/)
 - **Cenová história:** [90-dňové benchmarky jednotkových cien](./benchmarks.md)
@@ -254,7 +254,7 @@
 | Rauch Juice Bar Šťava | 0,8 l | 2,29 € | 2,86 €/l | – | do 24.12.2026 | – | nové (n=1) |
 | Red Bull 250 ml | 0,25 l | 0,99 € | 3,96 €/l | – | do 24.12.2026 | – | min 3,96 / med 4,76 (n=4) |
 | Schweppes Limonáda | 1,5 l | 1,49 € | 0,99 €/l | – | do 24.12.2026 | – | nové (n=1) |
-| Sulinka Minerálna voda | 1,25 l | 0,49 € | 0,39 €/l | – | do 24.12.2026 | – | nové (n=1) |
+| Sulinka Minerálna voda | 1,25 l | 0,49 € | 0,39 €/l | – | do 24.12.2026 | – | min 0,39 / med 0,42 (n=2) |
 | Xixo Ľadový čaj (broskyňa 1,5 l, jahoda 1,5 l) | 1,5 l | 1,29 € | 0,86 €/l | – | do 24.12.2026 | – | nové (n=1) |
 | Zlatíčko Dojčenská voda (nesýtená 2 l) | 2 l | 0,44 € | 0,22 €/l | – | do 24.12.2026 | – | nové (n=1) |
 | Zlatý Bažant Radler 0,0% 500ml plechovka | 0,5 l | 0,69 € | 1,38 €/l | – | do 24.12.2026 | – | nové (n=1) |
