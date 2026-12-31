@@ -1,7 +1,7 @@
 # Tesco Slovensko – Aktuálne akciové potraviny
 
-- **Posledná aktualizácia:** 2026-12-28 15:00 CET
-- **Počet položiek:** 276
+- **Posledná aktualizácia:** 2026-12-31 13:56 CET
+- **Počet položiek:** 261
 - **Zdroj:** [zlacnene.sk (prísny filter predajcu: Tesco)](https://www.zlacnene.sk/akciovy-tovar/tesco/sk-potraviny/)
 - **Cenová história:** [90-dňové benchmarky jednotkových cien](./benchmarks.md)
 - **Poznámka:** Overená zhoda predajcu == Tesco na každej karte (odfiltrovaných cudzích/fallback ponúk: 6).
@@ -123,23 +123,19 @@
 | Pivec rožok 59 g | 59 g | 0,49 € | 8,31 €/kg | -14 % | do 3.1.2027 | – | nové (n=1) |
 | Racio Free Style ryžové chlebíčky s príchuťou syra, 25g | 25g | 0,61 € / appka: 0,45 € | 24,40 €/kg | -26 % | do 3.1.2027 | Tesco Clubcard | min 18,00 / med 21,20 (n=2) |
 
-## Trvanlivé potraviny (14)
+## Trvanlivé potraviny (10)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
 | Bamee orientálna instantná rezancová polievka viac druhov, 60 g | 60 g | 0,92 € | 15,33 €/kg | – | do 3.1.2027 | – | nové (n=1) |
-| Carpathia instantná polievka viac druhov, 44-73 g | 73 g | 0,99 € / appka: 0,66 € | 13,56 €/kg | -33 % | do 29.12.2026 | Tesco Clubcard; 2+1 | min 9,04 / med 11,30 (n=2) |
-| Dr. Oetker ovsená kaša viac druhov, 53 - 58 g | 58 g | 0,61 € / appka: 0,49 € | 10,52 €/kg | -20 % | do 29.12.2026 | Tesco Clubcard | min 8,45 / med 9,48 (n=2) |
 | Franz Josef Kaiser Exclusive pesto viac druhov, 190 g | 190 g | 2,99 € / appka: 2,39 € | 15,74 €/kg | -20 % | do 3.1.2027 | Tesco Clubcard | min 12,58 / med 14,16 (n=2) |
 | Giana baranie rohy 660 g | 660 g | 3,49 € / appka: 2,65 € | 5,29 €/kg | -24 % | do 3.1.2027 | Tesco Clubcard | min 4,02 / med 4,65 (n=2) |
 | Josef Kaiser Exclusive sardelové očká v rastlinnom oleji s kaparami, 45 g | 45 g | 2,99 € / appka: 2,35 € | 66,44 €/kg | -21 % | do 31.12.2026 | cena s kupónom v aplikácii clubcard 1.79 | min 52,22 / med 59,33 (n=2) |
 | Lagris ryža gul'atozrnná lúpaná 1kg | 1kg | 2,65 € / appka: 1,79 € | 2,65 €/kg | -32 % | do 3.1.2027 | Tesco Clubcard | min 1,79 / med 2,22 (n=2) |
 | Natur Farm uhorky 680 g | 680 g | 2,19 € / appka: 1,19 € | 3,22 €/kg | -46 % | do 3.1.2027 | cena s kupónom v aplikácii clubcard 1.09 | min 1,75 / med 3,22 (n=3) |
-| Nutella Ferrero 600 g | 600 g | 7,69 € / appka: 5,99 € | 12,82 €/kg | -22 % | do 29.12.2026 | Tesco Clubcard | min 9,99 / med 11,41 (n=2) |
 | Rybex Paté Tuna španielska Valencia balené, 100 g | 100 g | 2,79 € / appka: 2,19 € | 27,90 €/kg | -22 % | do 3.1.2027 | Tesco Clubcard | min 21,90 / med 24,90 (n=4) |
 | Snico Horčica 180 g | 180 g | 1,49 € / appka: 0,75 € | 8,28 €/kg | -50 % | do 3.1.2027 | Tesco Clubcard; cena od 2ks | min 1,97 / med 3,73 (n=4) |
 | Tatra Salko 397 g | 397 g | 2,29 € / appka: 1,59 € | 5,77 €/kg | -31 % | do 3.1.2027 | Tesco Clubcard | min 3,76 / med 4,01 (n=8) |
-| Vitana Bistro 63 g | 63 g | 1,89 € / appka: 1,29 € | 30,00 €/kg | -32 % | do 29.12.2026 | Tesco Clubcard | min 20,48 / med 25,24 (n=2) |
 | Vénusz slnečnicový olej 1l | 1l | 3,39 € / appka: 1,89 € | 3,39 €/l | -44 % | do 3.1.2027 | Tesco Clubcard | min 1,80 / med 1,89 (n=3) |
 
 ## Mrazené potraviny (4)
@@ -157,7 +153,7 @@
 |---|---|---:|---:|---:|---|---|---|
 | Hellmann's Majolenka originál 500 ml | 500 ml | 2,49 € | 4,98 €/l | -53 % | do 3.1.2027 | – | nové (n=1) |
 
-## Cukrovinky a pochutiny (65)
+## Cukrovinky a pochutiny (63)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -177,7 +173,6 @@
 | Figaro likérový dezert s vaječným a čokoládovým likérom, 220 g | 220 g | 7,49 € / appka: 5,69 € | 34,05 €/kg | -24 % | do 3.1.2027 | Tesco Clubcard | min 25,87 / med 29,96 (n=2) |
 | Figaro Liqueur dezert whisky a cherry likér 220 g | 220 g | 7,49 € / appka: 5,69 € | 34,05 €/kg | -24 % | do 3.1.2027 | Tesco Clubcard | min 25,87 / med 29,96 (n=2) |
 | Figaro Yami 450 g | 450 g | 13,49 € / appka: 9,99 € | 29,98 €/kg | -26 % | do 3.1.2027 | Tesco Clubcard | min 22,20 / med 26,09 (n=2) |
-| Figaro čokoláda na varenie 90g | 90g | 1,89 € / appka: 0,99 € | 21,00 €/kg | -48 % | do 29.12.2026 | Tesco Clubcard | min 11,00 / med 16,00 (n=2) |
 | Figaro šišky s vaječným likérom 27,5 g | 27,5 g | 0,95 € / appka: 0,72 € | 34,55 €/kg | -24 % | do 3.1.2027 | Tesco Clubcard | min 26,19 / med 30,37 (n=2) |
 | Figy balené 200 g | 200 g | 2,49 € / appka: 1,79 € | 12,45 €/kg | -28 % | do 3.1.2027 | Tesco Clubcard | min 8,95 / med 10,70 (n=2) |
 | Gloria salónky s banánovou príchuťou. v kakaovej poleve 300 g | 300 g | 3,19 € / appka: 2,39 € | 10,63 €/kg | -25 % | do 3.1.2027 | Tesco Clubcard | min 7,96 / med 9,29 (n=2) |
@@ -212,7 +207,6 @@
 | Orion arabesky želė 180g | 180g | 4,79 € / appka: 3,59 € | 26,61 €/kg | -25 % | do 3.1.2027 | Tesco Clubcard | min 19,15 / med 19,94 (n=3) |
 | Orion Margot salónky 340 g | 340 g | 7,49 € / appka: 5,69 € | 22,03 €/kg | -24 % | do 3.1.2027 | Tesco Clubcard | min 16,15 / med 16,74 (n=3) |
 | Orion Zlatá vianočná kolekcia 350 g | 350 g | 15,99 € / appka: 11,89 € | 45,69 €/kg | -26 % | do 3.1.2027 | Tesco Clubcard | min 33,97 / med 39,83 (n=2) |
-| Pom-Bär Crizzlies originál smažený zemiakový snack solený, 155 g | 155 g | 3,59 € / appka: 2,39 € | 23,16 €/kg | -33 % | do 29.12.2026 | Tesco Clubcard | min 15,42 / med 19,29 (n=2) |
 | Raffaello vianočná hviezdička 40 g | 40 g | 3,59 € / appka: 2,69 € | 89,75 €/kg | -25 % | do 3.1.2027 | Tesco Clubcard | min 67,25 / med 78,50 (n=2) |
 | Slovakia araíidy solené, pražené, 400 g | 400 g | 3,49 € / appka: 2,69 € | 8,72 €/kg | -23 % | do 3.1.2027 | Tesco Clubcard | min 6,72 / med 7,72 (n=2) |
 | Slovakia vrúbky 120 g | 120 g | 2,19 € / appka: 1,59 € | 18,25 €/kg | -27 % | do 3.1.2027 | Tesco Clubcard | min 12,42 / med 13,25 (n=3) |
@@ -227,7 +221,7 @@
 | Winterminis 400g | 400g | 6,99 € / appka: 5,49 € | 17,47 €/kg | -21 % | do 3.1.2027 | Tesco Clubcard | min 13,72 / med 15,59 (n=2) |
 | Wolnosc arašidovo-marcipánová tyčinka v čokoláde 50 g | 50 g | 0,79 € / appka: 0,59 € | 15,80 €/kg | -25 % | do 3.1.2027 | Tesco Clubcard | min 11,80 / med 13,80 (n=2) |
 
-## Nealkoholické nápoje (22)
+## Nealkoholické nápoje (21)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -235,7 +229,6 @@
 | Birell Svetlé nealkoholické pivo 500 ml | 500 ml | 1,15 € / appka: 0,65 € | 2,30 €/l | -43 % | do 3.1.2027 | Tesco Clubcard | min 1,30 / med 1,80 (n=2) |
 | Coca-Cola 2l | 2l | 2,99 € / appka: 1,69 € | 1,50 €/l | -43 % | do 3.1.2027 | cena s kupónom v aplikácii clubcard 1.55 | min 0,80 / med 1,22 (n=8) |
 | Coca-Cola, 4 × 330 ml | 4 x 330 ml | 3,69 € / appka: 2,89 € | 2,80 €/l | -22 % | do 3.1.2027 | Tesco Clubcard | min 0,80 / med 1,22 (n=8) |
-| DrWitt viac druhov, 0,75 l | 0,75 l | 1,79 € / appka: 1,29 € | 2,39 €/l | -28 % | do 29.12.2026 | Tesco Clubcard | min 1,72 / med 2,06 (n=2) |
 | Fatra minerálna voda 1L | 1L | 1,45 € / appka: 1,29 € | 1,45 €/l | -11 % | do 3.1.2027 | cena s kupónom v aplikácii clubcard 0.99 | min 1,29 / med 1,37 (n=2) |
 | Gemerka Magnézium a vápnik minerálna voda jemne perlivá 1,5 l | 1,5 l | 0,61 € / appka: 0,41 € | 0,41 €/l | -33 % | do 3.1.2027 | Tesco Clubcard; cena od 6ks | min 0,28 / med 0,34 (n=2) |
 | Hell energetický drink viac druhov, 500 ml | 500 ml | 1,39 € / appka: 0,99 € | 2,78 €/l | -29 % | do 3.1.2027 | Tesco Clubcard | min 1,98 / med 2,38 (n=2) |
@@ -265,7 +258,7 @@
 | Madami krabička so šťavnatými čajmi darčekové balenie | – | 16,99 € / appka: 11,99 € | – | -29 % | do 3.1.2027 | Tesco Clubcard | – |
 | Teekanne Magic Winter 6 x 5 vrecúšok, 71,25 g | 71,25 g | 5,39 € / appka: 4,29 € | – | -20 % | do 3.1.2027 | Tesco Clubcard | – |
 
-## Alkoholické nápoje (62)
+## Alkoholické nápoje (58)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
@@ -280,9 +273,7 @@
 | Doppio Passo Primitivo červené víno, 0,75 l | 0,75 l | 10,49 € / appka: 7,99 € | 13,99 €/l | -24 % | do 3.1.2027 | Tesco Clubcard | min 10,66 / med 12,32 (n=2) |
 | Elesko Pálava biele víno polosuché, 0,375 l | 0,375 l | 5,49 € / appka: 4,39 € | 14,64 €/l | -20 % | do 3.1.2027 | Tesco Clubcard | min 11,71 / med 13,18 (n=2) |
 | Faustino Cava Brut Reserva 0.75l | 0.75l | 14,99 € / appka: 11,49 € | 19,99 €/l | -23 % | do 3.1.2027 | Tesco Clubcard | min 15,32 / med 17,66 (n=2) |
-| Fernet Stock 0,7l | 0,7l | 12,99 € / appka: 9,99 € | 18,56 €/l | -23 % | do 29.12.2026 | Tesco Clubcard | min 12,99 / med 14,27 (n=3) |
 | Gambrinus Originál 10% pivo výčapné svetlé 500 ml | 500 ml | 0,75 € / appka: 0,39 € | 1,50 €/l | -48 % | do 3.1.2027 | Tesco Clubcard | min 0,78 / med 1,14 (n=2) |
-| Goral Master vodka 40 % 0,7l | 0,7l | 17,99 € / appka: 14,29 € | 25,70 €/l | -21 % | do 29.12.2026 | Tesco Clubcard | min 20,41 / med 23,05 (n=2) |
 | Gran Torino Aperitivo 11 % 1l | 1l | 21,99 € / appka: 12,49 € | 21,99 €/l | -43 % | do 3.1.2027 | Tesco Clubcard | min 12,49 / med 17,24 (n=2) |
 | Guinness plechovka, 0,44 l | 0,44 l | 2,15 € / appka: 1,79 € | 4,89 €/l | -17 % | do 3.1.2027 | Tesco Clubcard | min 4,07 / med 4,48 (n=2) |
 | Hanácka Griotte likér 25 % 0,5l | 0,5l | 7,19 € / appka: 5,49 € | 14,38 €/l | -24 % | do 3.1.2027 | Tesco Clubcard | min 10,98 / med 12,68 (n=2) |
@@ -303,7 +294,6 @@
 | Mucha Sekt 0,75 l | 0,75 l | 8,29 € / appka: 4,95 € | 11,05 €/l | -40 % | do 3.1.2027 | Tesco Clubcard | min 6,60 / med 8,82 (n=2) |
 | Old Herold bošácka slivovica 52 % 0,7l +2 poháre | 0,7l | 32,99 € / appka: 24,99 € | 47,13 €/l | -24 % | do 3.1.2027 | Tesco Clubcard | min 35,70 / med 41,42 (n=2) |
 | Olé! Mexicana Silver 38 % 0.7l | 0.7l | 12,99 € / appka: 9,99 € | 18,56 €/l | -23 % | do 3.1.2027 | Tesco Clubcard | min 14,27 / med 16,41 (n=2) |
-| Originál spišská slivovica Kosher 52 % 0,7l | 0,7l | 24,99 € / appka: 16,99 € | 35,70 €/l | -32 % | do 29.12.2026 | Tesco Clubcard | min 24,27 / med 29,98 (n=2) |
 | Pilsner Urquell 500 ml | 500 ml | 1,39 € / appka: 1,09 € | 2,78 €/l | -22 % | do 3.1.2027 | cena s kupónom v aplikácii clubcard 0.95 | min 1,90 / med 2,18 (n=7) |
 | Pilsner Urquell 500 ml flaša | 500 ml | 1,49 € / appka: 0,99 € | 2,98 €/l | -34 % | do 3.1.2027 | cena s kupónom v aplikácii clubcard 0.93 | min 1,98 / med 2,98 (n=8) |
 | Pilsner Urquell fľaša, 1l | 1l | 10,99 € / appka: 7,99 € | 10,99 €/l | -27 % | do 3.1.2027 | Tesco Clubcard | min 1,98 / med 2,98 (n=8) |
@@ -318,7 +308,6 @@
 | Rum legenda 38 % 0.7l + pohár | 0.7l | 26,99 € / appka: 18,99 € | 38,56 €/l | -30 % | do 3.1.2027 | Tesco Clubcard | min 27,13 / med 32,84 (n=2) |
 | Snöflingor glögg aromatizovaný nápoj na báze červeného vína, 0,75 l | 0,75 l | 4,99 € / appka: 3,99 € | 6,65 €/l | -20 % | do 3.1.2027 | Tesco Clubcard | min 5,32 / med 5,99 (n=2) |
 | Tatratea originál 52 % 0,7l | 0,7l | 19,99 € / appka: 16,79 € | 28,56 €/l | -16 % | do 3.1.2027 | Tesco Clubcard | min 23,99 / med 26,27 (n=2) |
-| Tatratea originál darčekové balenie 52 % 0.7l + 2 poháre | 0.7l | 28,99 € / appka: 17,99 € | 41,41 €/l | -38 % | do 28.12.2026 | Tesco Clubcard | min 25,70 / med 33,55 (n=2) |
 | Templářské sklepy darčekové balenie, 2x0,75l | 2x0,75l | 13,49 € / appka: 8,99 € | 8,99 €/l | -33 % | do 3.1.2027 | Tesco Clubcard | min 5,99 / med 7,49 (n=2) |
 | Tesco Finest Rizling vlašský biele víno suché, neskorý zber, 0.75l | 0.75l | 6,69 € / appka: 5,19 € | 8,92 €/l | -22 % | do 3.1.2027 | Tesco Clubcard | min 6,92 / med 7,92 (n=2) |
 | Tokaj Tokajský výber 0,5 l | 0,5 l | 20,99 € / appka: 14,99 € | 41,98 €/l | -29 % | do 3.1.2027 | Tesco Clubcard | min 29,98 / med 35,98 (n=2) |
@@ -332,17 +321,13 @@
 | Zlatý Bažant 7 x 0,33l + pohár | 7 x 0,33l | 11,99 € / appka: 8,99 € | 5,19 €/l | -25 % | do 3.1.2027 | Tesco Clubcard | min 3,89 / med 4,54 (n=2) |
 | Zlatý Bažant 73 7 x 0.5l+ krígel' | 7 x 0.5l | 9,99 € / appka: 7,49 € | 2,85 €/l | -25 % | do 3.1.2027 | Tesco Clubcard | min 2,14 / med 2,50 (n=2) |
 
-## Detská výživa (7)
+## Detská výživa (3)
 
 | Produkt | Balenie | Akciová cena | Jednotková cena | Zľava | Platnosť | Vernostná appka | 90d benchmark |
 |---|---|---:|---:|---:|---|---|---|
-| Gerber Organic detské chrumky 35 g | 35 g | 3,55 € / appka: 2,59 € | 101,43 €/kg | -27 % | do 28.12.2026 | Tesco Clubcard | min 74,00 / med 87,72 (n=2) |
-| Hami kaša 210 g | 210 g | 2,95 € | 14,05 €/kg | – | do 28.12.2026 | – | nové (n=1) |
 | Kubík ovocná kapsička 100 g | 100 g | 0,62 € / appka: 0,47 € | 6,20 €/kg | -24 % | do 3.1.2027 | Tesco Clubcard; cena od 4ks | min 4,70 / med 5,45 (n=2) |
 | Nutrilon detské mlieko viac druhov 800 g | 800 g | 14,95 € | 18,69 €/kg | – | do 3.1.2027 | – | nové (n=1) |
 | Opavia Brumík vianočný autobus 2 x 150 g | 2 x 150 g | 6,99 € / appka: 5,39 € | 23,30 €/kg | -23 % | do 3.1.2027 | Tesco Clubcard | min 17,97 / med 20,63 (n=2) |
-| Sunar ovocná kašička 120 g | 120 g | 1,25 € | 10,42 €/kg | – | do 28.12.2026 | – | nové (n=1) |
-| Sunárek Detský rozpustný nápoj 200 g | 200 g | 5,69 € / appka: 4,39 € | 28,45 €/kg | -23 % | do 28.12.2026 | Tesco Clubcard | min 21,95 / med 25,20 (n=2) |
 
 ## Ostatné potraviny (3)
 

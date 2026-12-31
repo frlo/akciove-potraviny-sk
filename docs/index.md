@@ -2,9 +2,9 @@
 
 Automaticky aktualizovaný prehľad akciových potravín zo slovenských reťazcov v čistom Markdown formáte pre AI agentov a rýchle vyhľadávanie.
 
-- **Posledná aktualizácia:** 2026-12-28 15:00 CET
-- **Spolu položiek:** 1466
-- **90-dňová cenová história:** [benchmarks.md](./benchmarks.md) (3725 produktov / 5131 unikátnych akciových záznamov)
+- **Posledná aktualizácia:** 2026-12-31 13:56 CET
+- **Spolu položiek:** 1448
+- **90-dňová cenová história:** [benchmarks.md](./benchmarks.md) (3725 produktov / 5217 unikátnych akciových záznamov)
 - **Plán aktualizácie:** Pondelok a štvrtok o 06:00 CET (GitHub Actions)
 
 ## Reťazce
@@ -13,8 +13,8 @@ Automaticky aktualizovaný prehľad akciových potravín zo slovenských reťazc
 |---|---|---:|---|---|
 | Lidl Slovensko | [lidl.md](./lidl.md) | 9 | 28.12.2026 – 03.01.2027 | lidl.sk (oficiálne webové akcie) + endpoints.leaflets.schwarz (PDF leták) |
 | Kaufland Slovensko | [kaufland.md](./kaufland.md) | 236 | aktuálne platné ponuky | zlacnene.sk (prísny filter predajcu: Kaufland) |
-| Tesco Slovensko | [tesco.md](./tesco.md) | 276 | aktuálne platné ponuky | zlacnene.sk (prísny filter predajcu: Tesco) |
-| Billa Slovensko | [billa.md](./billa.md) | 945 | 23.12.2026 – 29.12.2026 | billa.sk oficiálne API (KW 52/2026) |
+| Tesco Slovensko | [tesco.md](./tesco.md) | 261 | aktuálne platné ponuky | zlacnene.sk (prísny filter predajcu: Tesco) |
+| Billa Slovensko | [billa.md](./billa.md) | 942 | 23.12.2026 – 29.12.2026 | billa.sk oficiálne API (KW 52/2026) |
 
 ## Cenové benchmarky (90 dní)
 
